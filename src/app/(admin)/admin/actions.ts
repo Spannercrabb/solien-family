@@ -4,6 +4,8 @@ import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { adminDb, BUCKET } from "@/lib/server-env";
 import { authClient, requireAdmin } from "@/lib/admin-auth";
+import { headers } from "next/headers";
+import { verifyTurnstile } from "@/lib/turnstile";
 
 const STATUSES = ["pending", "approved", "rejected", "added"] as const;
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
@@ -12,6 +14,13 @@ export async function signIn(_prev: { error?: string } | undefined, form: FormDa
   const email = String(form.get("email") || "").trim().toLowerCase();
   const password = String(form.get("password") || "");
   if (!email || !password) return { error: "Enter your email and password." };
+  // Bot check first, so nobody can script password guesses or burn the shared
+  // sign-in rate limit (every sign-in reaches Supabase from Vercel's addresses).
+  const h = await headers();
+  const ip = h.get("x-real-ip") || h.get("x-forwarded-for")?.split(",")[0]?.trim() || null;
+  if (!(await verifyTurnstile(String(form.get("cf-turnstile-response") || ""), ip, "admin_login"))) {
+    return { error: "Please complete the check that you're not a robot, then try again." };
+  }
   const supabase = await authClient();
   const { error } = await supabase.auth.signInWithPassword({ email, password });
   if (error) return { error: "That email and password don't match an admin account." };

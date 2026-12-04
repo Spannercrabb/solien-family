@@ -85,6 +85,7 @@
     "sectionAny": "The whole page",
     "removePhoto": "Remove",
     "photoAlt": "Photo you chose",
-    "required": "required"
+    "required": "required",
+    "privacy": "Only the family admins can see your contact details, and they use them only to ask you about what you sent. If you want something you sent deleted, send a message through this form and the admins will remove it."
   }
 }

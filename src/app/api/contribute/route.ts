@@ -53,7 +53,9 @@ export async function POST(req: Request) {
 
     const db = adminDb();
 
-    // Rate limit: 5 an hour, 20 a day, per (salted, hashed) address.
+    // Rate limit per (salted, hashed) address. Generous on purpose: PNG mobile
+    // carriers put many customers behind one shared address, and Turnstile is the
+    // bot gate. This only stops a runaway loop or a determined flood.
     const ipHash = ip ? createHash("sha256").update(env.ipHashSalt + ip).digest("hex") : null;
     if (ipHash) {
       const since = (ms: number) => new Date(Date.now() - ms).toISOString();
@@ -62,12 +64,13 @@ export async function POST(req: Request) {
         db.from("submissions").select("id", { count: "exact", head: true }).eq("ip_hash", ipHash).gte("created_at", since(86400e3)),
       ]);
       if (hour.error || day.error) throw hour.error || day.error;
-      if ((hour.count ?? 0) >= 5 || (day.count ?? 0) >= 20) return json({ error: "rateLimited" }, 429);
+      if ((hour.count ?? 0) >= 30 || (day.count ?? 0) >= 100) return json({ error: "rateLimited" }, 429);
     }
 
     // Photos: check and clean every file before anything is stored.
     const files = form.getAll("photos").filter((f): f is File => typeof f !== "string" && f.size > 0);
     if (files.length > LIMITS.photos) return json({ error: "tooManyPhotos" }, 400);
+    if (parsed.type === "translation" && files.length > 0) return json({ error: "generic" }, 400);
     if (parsed.type === "photo" && files.length === 0) return json({ error: "required", field: "photos" }, 400);
     let total = 0;
     const clean: { bytes: Uint8Array; width: number; height: number }[] = [];
@@ -75,7 +78,7 @@ export async function POST(req: Request) {
       if (f.size > LIMITS.photoBytes) return json({ error: "tooBig" }, 413);
       total += f.size;
       if (total > LIMITS.totalBytes) return json({ error: "tooBig" }, 413);
-      const info = sanitizeJpeg(new Uint8Array(await f.arrayBuffer()));
+      const info = await sanitizeJpeg(new Uint8Array(await f.arrayBuffer()));
       if (!info) return json({ error: "notImage" }, 400);
       if (Math.max(info.width, info.height) > LIMITS.photoMaxSide * 1.25) return json({ error: "tooBig" }, 413);
       clean.push(info);

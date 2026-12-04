@@ -85,7 +85,7 @@ async function Queue({ searchParams }: { searchParams: PageProps<"/admin">["sear
                     <span className="queue-media">
                       {thumb ? (
                         // eslint-disable-next-line @next/next/no-img-element -- short-lived signed URL
-                        <img src={thumb} alt="" width={56} height={56} />
+                        <img src={thumb} alt="" width={56} height={56} loading="lazy" decoding="async" />
                       ) : (
                         <span className={`queue-glyph t-${r.type}`} aria-hidden="true">{TYPE_LABEL[r.type][0]}</span>
                       )}

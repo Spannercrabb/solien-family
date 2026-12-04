@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import type { Ui } from "@/lib/content";
-import { LIMITS, TYPES, type SubmissionType } from "@/lib/submission";
+import { EMAIL_RE, LIMITS, PHONE_RE, TYPES, type SubmissionType } from "@/lib/submission";
 
 export type SectionOption = { id: string; label: string };
 type Strings = Ui["contribute"];
@@ -37,7 +37,7 @@ async function shrink(file: File): Promise<Blob> {
       if (!ctx) throw new Error("no canvas");
       ctx.drawImage(bitmap, 0, 0, w, h);
       const blob = await new Promise<Blob | null>((r) => canvas.toBlob(r, "image/jpeg", quality));
-      if (blob && blob.size <= LIMITS.photoBytes) return blob;
+      if (blob && blob.size <= LIMITS.photoTarget) return blob;
     }
     throw new Error("tooBig");
   } finally {
@@ -81,9 +81,10 @@ export function ContributeForm({
     /* eslint-enable react-hooks/set-state-in-effect */
   }, [sections]);
 
-  // Turnstile: load once, render into our box.
+  // Turnstile: load once, render into our box (again only after "send another").
+  const done = status === "sent";
   useEffect(() => {
-    if (!turnstileSiteKey || status === "sent") return;
+    if (!turnstileSiteKey || done) return;
     let cancelled = false;
     const render = () => {
       if (cancelled || !captchaRef.current || !window.turnstile || widgetId.current) return;
@@ -111,13 +112,23 @@ export function ContributeForm({
       if (widgetId.current && window.turnstile) window.turnstile.remove(widgetId.current);
       widgetId.current = null;
     };
-  }, [turnstileSiteKey, turnstileLang, status]);
+  }, [turnstileSiteKey, turnstileLang, done]);
 
+  // Take the reader to the field that needs fixing (or to the message).
   useEffect(() => {
-    if (error) errorRef.current?.focus();
+    if (!error) return;
+    const el = error.field ? formRef.current?.querySelector<HTMLElement>(`[name="${error.field}"]`) : null;
+    if (el && error.field !== "photos") {
+      el.focus();
+      el.scrollIntoView({ block: "center" });
+    } else {
+      errorRef.current?.focus();
+    }
   }, [error]);
 
-  useEffect(() => () => photos.forEach((p) => URL.revokeObjectURL(p.url)), [photos]);
+  const photosRef = useRef<Photo[]>([]);
+  useEffect(() => { photosRef.current = photos; }, [photos]);
+  useEffect(() => () => photosRef.current.forEach((p) => URL.revokeObjectURL(p.url)), []);
 
   async function addPhotos(list: FileList | null) {
     if (!list || list.length === 0) return;
@@ -158,21 +169,29 @@ export function ContributeForm({
     const form = e.currentTarget;
     const data = new FormData(form);
 
-    // Friendly checks first; the server checks everything again.
-    if (!String(data.get("email") || "").trim() && !String(data.get("phone") || "").trim()) {
-      return setError({ code: "contact", field: "email" });
-    }
-    if (type === "photo" && photos.length === 0) return setError({ code: "required", field: "photos" });
-    if (type === "tree" && living !== "no" && data.get("p_consent") !== "yes") {
-      return setError({ code: "consent", field: "p_consent" });
-    }
-    if (data.get("rights") !== "yes") return setError({ code: "rights", field: "rights" });
+    // Check everything here first, so nobody on paid data uploads photos only to be
+    // told a field is missing. The server checks everything again.
+    const v = (k: string) => String(data.get(k) || "").trim();
+    const fail = (code: ErrorCode, field?: string) => { setError({ code, field }); return true; };
+    const invalidNow =
+      (type === "tree" && !v("p_fullName") && fail("required", "p_fullName")) ||
+      (type === "tree" && living !== "no" && data.get("p_consent") !== "yes" && fail("consent", "p_consent")) ||
+      (type === "tree" && !v("p_parents") && fail("required", "p_parents")) ||
+      (type === "translation" && !v("suggested") && fail("required", "suggested")) ||
+      ((type === "story" || type === "correction") && !v("body") && fail("required", "body")) ||
+      (type === "photo" && photos.length === 0 && fail("required", "photos")) ||
+      (!v("name") && fail("required", "name")) ||
+      (!v("email") && !v("phone") && fail("contact", "email")) ||
+      (!!v("email") && !EMAIL_RE.test(v("email")) && fail("required", "email")) ||
+      (!!v("phone") && !PHONE_RE.test(v("phone")) && fail("required", "phone")) ||
+      (data.get("rights") !== "yes" && fail("rights", "rights"));
+    if (invalidNow) return;
     if (turnstileSiteKey && !String(data.get("cf-turnstile-response") || "")) {
       return setError({ code: "captcha" });
     }
 
     data.delete("photos");
-    photos.forEach((p, i) => data.append("photos", p.blob, `photo-${i + 1}.jpg`));
+    if (type !== "translation") photos.forEach((p, i) => data.append("photos", p.blob, `photo-${i + 1}.jpg`));
     data.set("type", type);
     data.set("locale", locale);
 
@@ -325,7 +344,9 @@ export function ContributeForm({
       {type !== "translation" && (
         <div className="field">
           <span className="label" id={f("photos-label")}>
-            {ui.photos}{type === "photo" && <> <span className="req">({ui.required})</span></>}
+            {type === "photo"
+              ? <>{ui.photos.replace(/\s*\(.*\)\s*$/, "")} <span className="req">({ui.required})</span></>
+              : ui.photos}
           </span>
           <p className="field-hint" id={f("photos-hint")}>{ui.photosHint}</p>
           {photos.length > 0 && (
@@ -334,7 +355,7 @@ export function ContributeForm({
                 <li key={p.url}>
                   {/* eslint-disable-next-line @next/next/no-img-element -- local preview of a blob */}
                   <img src={p.url} alt={`${ui.photoAlt} ${i + 1}`} />
-                  <button type="button" className="btn-pill btn-quiet" onClick={() => removePhoto(i)}>{ui.removePhoto}</button>
+                  <button type="button" className="btn-pill btn-quiet" aria-label={`${ui.removePhoto} ${i + 1}`} onClick={() => removePhoto(i)}>{ui.removePhoto}</button>
                 </li>
               ))}
             </ul>
@@ -380,6 +401,8 @@ export function ContributeForm({
         <input type="checkbox" name="rights" value="yes" aria-invalid={invalid("rights")} aria-describedby={describedBy("rights")} />
         <span>{ui.rights}</span>
       </label>
+
+      <p className="field-hint privacy-note">{ui.privacy}</p>
 
       <div ref={captchaRef} className="captcha" />
 

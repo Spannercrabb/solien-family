@@ -11,7 +11,8 @@ export const LIVING = ["yes", "no", "unsure"] as const;
 
 export const LIMITS = {
   photos: 5,
-  photoBytes: 1_200_000, // per photo, after shrinking in the browser
+  photoBytes: 1_200_000, // per photo, server cap
+  photoTarget: 750_000, // per photo, what the browser shrinks to (5 x 750 KB fits the total)
   totalBytes: 4_000_000, // whole request stays under Vercel's 4.5 MB body limit
   photoMaxSide: 1600, // px, longest side after shrinking
   name: 120,

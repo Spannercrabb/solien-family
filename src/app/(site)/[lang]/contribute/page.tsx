@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { LOCALE_INFO, LOCALES, isLocale, localePath } from "@/lib/locales";
 import { getPageContent, getUi } from "@/lib/content";
 import { SITE } from "@/lib/render-page";
-import { LanguageBar } from "@/components/LanguageBar";
+import { DraftBanner, LanguageBar } from "@/components/LanguageBar";
 import { ContributeForm, type SectionOption } from "@/components/ContributeForm";
 
 export async function generateMetadata({ params }: PageProps<"/[lang]/contribute">): Promise<Metadata> {
@@ -45,6 +45,9 @@ export default async function ContributePage({ params }: PageProps<"/[lang]/cont
   return (
     <>
       <LanguageBar current={lang} label={ui.language.label} rest="/contribute" />
+      {LOCALE_INFO[lang].draft && (
+        <DraftBanner text={ui.language.draftBanner} linkText={ui.language.draftBannerLink} href={`${localePath(lang, "/contribute")}?type=translation`} />
+      )}
       <header className="form-masthead">
         <a href={localePath(lang)} className="form-brand">Solien Besena</a>
         <a href={localePath(lang)} className="form-back">{ui.contribute.backToSite}</a>

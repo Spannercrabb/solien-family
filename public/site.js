@@ -118,8 +118,13 @@ if(document.readyState==='complete')hideLoading();else window.addEventListener('
           if(ancestor.tagName==='DETAILS')ancestor.open=true;
           ancestor=ancestor.parentNode;
         }
+        // Build the highlight from text nodes: page text is never parsed as HTML.
         var span=document.createElement('span');
-        span.innerHTML=n.textContent.replace(re,'<mark class="highlight">$1</mark>');
+        n.textContent.split(re).forEach(function(part,i){
+          if(!part)return;
+          if(i%2===1){var m=document.createElement('mark');m.className='highlight';m.textContent=part;span.appendChild(m);}
+          else span.appendChild(document.createTextNode(part));
+        });
         n.parentNode.replaceChild(span,n);
       });
       if(nodes.length>0){
@@ -515,7 +520,7 @@ window.initInteractiveTree=function(){
       if(hoverNode){
         var tipText='<strong style="color:#c9a86a">'+esc(hoverNode.name)+'</strong>';
         if(hoverNode.sub)tipText+='<br><span style="opacity:.8">'+esc(hoverNode.sub)+'</span>';
-        if(hoverNode.children&&hoverNode.children.length>0)tipText+='<br><span style="font-size:.75rem;opacity:.6">'+(hoverNode.expanded===false?I18N.clickToExpand:I18N.clickToCollapse)+'</span>';
+        if(hoverNode.children&&hoverNode.children.length>0)tipText+='<br><span style="font-size:.75rem;opacity:.6">'+esc(hoverNode.expanded===false?I18N.clickToExpand:I18N.clickToCollapse)+'</span>';
         tooltip.innerHTML=tipText;
         tooltip.style.display='block';
         var container=document.getElementById('interactive-tree-container');

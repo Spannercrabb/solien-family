@@ -85,6 +85,7 @@
     "sectionAny": "Seluruh halaman",
     "removePhoto": "Hapus",
     "photoAlt": "Foto yang Anda pilih",
-    "required": "wajib diisi"
+    "required": "wajib diisi",
+    "privacy": "Hanya admin keluarga yang dapat melihat detail kontak Anda, dan detail itu hanya dipakai untuk bertanya tentang kiriman Anda. Jika Anda ingin kiriman Anda dihapus, kirim pesan melalui formulir ini dan admin akan menghapusnya."
   }
 }

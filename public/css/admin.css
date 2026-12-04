@@ -81,6 +81,7 @@ textarea,input[type=email],input[type=password]{font:inherit;width:100%;padding:
 .danger summary{cursor:pointer;color:var(--ox);font-weight:600}
 .danger form{margin-top:10px}
 .check{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+.captcha{min-height:65px;margin-top:8px}
 .admin-error{background:#f6e3df;color:#6a2a22;border-radius:6px;padding:8px 12px;font-size:14px}
 
 /* sign-in */

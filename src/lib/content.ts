@@ -5,7 +5,7 @@ import { cacheLife } from "next/cache";
 import { DEFAULT_LOCALE, type Locale } from "./locales";
 
 // Page content lives in content/<locale>/ as HTML fragments written by us
-// (never user input), so it is safe to render with dangerouslySetInnerHTML.
+// (never user input); render-page.ts places them into the static HTML as-is.
 // Any file missing from a translation falls back to the English original,
 // so a half-finished translation never breaks the page.
 

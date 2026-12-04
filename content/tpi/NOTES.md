@@ -125,3 +125,7 @@ Janueri, Februeri, Mas, Epril, Me, Jun, Julai, Ogas, Septemba, Oktoba, Novemba, 
 
 - The English `ui.json` gained 8 new keys (`person.show*`, `sectionAny`, `removePhoto`, `photoAlt`, `required`) while this draft was being made; they are translated too.
 - Nothing was checked against Hiri Motu or Motu spellings; Motu words (besena, Peroveta, Roroipe, Nara, Koukou) are copied from the English.
+
+
+## Added later by Saul
+- `ui.json` contribute.privacy and person.livingNote were (re)written by Saul after the main pass; worth a speaker's check.

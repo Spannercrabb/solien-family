@@ -158,3 +158,7 @@ Word order and the use of `ese`, `be`, `ia/idia` should get the closest check.
 - Out of date as of Dec 2026: "Last updated: 14 March 2026" (footer); "trip planned April 2026" for Larantuka (`02`, `08`, `11`), now in the past; "revised with DNA evidence (February 2026)".
 - `10-sources.html` says Wilson (1975) is "likely MA thesis", while `11-mysteries.html` says the "citation now identified". This is a small inconsistency.
 - Helen Savisa Sariman (b. 1894) married Keven Sogo Solien in 1912 and, per the tree, Charlie Solien on 7 Feb 1964 at about 70. That is possible but worth checking. Archie Pan-Tung is likewise listed as husband of both Theresa Solien Jr and Helen (Savisa) Mary Solien.
+
+
+## Added later by Saul (not by the translator)
+- `ui.json` contribute.privacy: written by Saul after the main pass, NOT checked by anyone. English: "Only the family admins can see your contact details, and they use them only to ask you about what you sent. If you want something you sent deleted, send a message through this form and the admins will remove it."

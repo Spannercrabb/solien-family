@@ -86,3 +86,7 @@ Kept untranslated: personal names, nicknames ("Jimmy Malay", "Toaguba", "Handsom
 17. `sections/03-family-tree.html` — "7 children via Sariman" → "7 anak dengan istri dari keluarga Sariman"; "via X" elsewhere → "dari X" (mother) or "melalui X" (Charlie).
 18. `sections/03-family-tree.html` — "A suitor called 'Handsome Harry' was killed in a Moresby fracas; she did not mourn his demise" → "Seorang lelaki yang meminangnya … tewas dalam sebuah perkelahian di Moresby; Wilhelmina tidak berduka atas kematiannya".
 19. `tree.json` — "b. unknown, with Leslie Price" → "l. ?, dengan Leslie Price" (compact for the tree box).
+
+
+## Added later by Saul
+- `ui.json` contribute.privacy and person.livingNote were (re)written by Saul after the main pass; worth a speaker's check.

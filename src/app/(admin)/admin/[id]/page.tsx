@@ -26,7 +26,7 @@ async function Detail({ params }: { params: PageProps<"/admin/[id]">["params"] }
   if (!data) notFound();
   const r = data as Row;
   const signed = r.photos.length ? await db.storage.from(BUCKET).createSignedUrls(r.photos.map((p) => p.path), 600) : { data: [] };
-  const urls = (signed.data || []).map((s) => s.signedUrl).filter((u): u is string => !!u);
+  const urlByPath = new Map((signed.data || []).map((s) => [s.path, s.signedUrl]));
   const p = r.person;
   const living = p && p.living !== "no";
 
@@ -47,14 +47,20 @@ async function Detail({ params }: { params: PageProps<"/admin/[id]">["params"] }
           <section className="panel detail-content" aria-labelledby="what">
             <h2 id="what">What they sent</h2>
 
-            {urls.length > 0 && (
+            {r.photos.length > 0 && (
               <div className="detail-photos">
-                {urls.map((u, i) => (
-                  <a key={u} href={u} target="_blank" rel="noopener">
-                    {/* eslint-disable-next-line @next/next/no-img-element -- short-lived signed URL */}
-                    <img src={u} alt={`Photo ${i + 1} of ${urls.length}`} width={r.photos[i].width} height={r.photos[i].height} />
-                  </a>
-                ))}
+                {r.photos.map((p, i) => {
+                  const u = urlByPath.get(p.path);
+                  const alt = `Photo ${i + 1} of ${r.photos.length}`;
+                  return u ? (
+                    <a key={p.path} href={u} target="_blank" rel="noopener">
+                      {/* eslint-disable-next-line @next/next/no-img-element -- short-lived signed URL */}
+                      <img src={u} alt={alt} width={p.width} height={p.height} />
+                    </a>
+                  ) : (
+                    <p key={p.path} className="admin-error">{alt} couldn&rsquo;t be loaded. Refresh to try again.</p>
+                  );
+                })}
               </div>
             )}
 
@@ -83,7 +89,7 @@ async function Detail({ params }: { params: PageProps<"/admin/[id]">["params"] }
               <dl className="kv">
                 <dt>Name</dt><dd>{r.name}</dd>
                 <dt>Connection</dt><dd>{r.relationship || "—"}</dd>
-                <dt>Email</dt><dd>{r.email ? <a href={`mailto:${r.email}`}>{r.email}</a> : "—"}</dd>
+                <dt>Email</dt><dd>{r.email ? <a href={`mailto:${encodeURIComponent(r.email).replace("%40", "@")}`}>{r.email}</a> : "—"}</dd>
                 <dt>Phone</dt><dd>{r.phone ? <a href={`tel:${r.phone.replace(/[^\d+]/g, "")}`}>{r.phone}</a> : "—"}</dd>
                 <dt>Language</dt><dd>{LANG_LABEL[r.locale] ?? r.locale}</dd>
               </dl>
