@@ -54,12 +54,16 @@
       "livingNo": "No, passed away",
       "livingUnsure": "Not sure",
       "consent": "I have this person's permission to add them (or I am their parent or guardian).",
-      "livingNote": "For living people the site only shows a name, never dates, places or photos, and only with their permission.",
+      "livingNote": "For a living person the site shows only what they agree to below, and nothing at all without their permission.",
       "born": "Year or date born (optional)",
       "died": "Year or date passed away (optional)",
       "parents": "Parents (names)",
       "spouse": "Husband or wife (optional)",
-      "notes": "Anything else (optional)"
+      "notes": "Anything else (optional)",
+      "show": "What may the site show about this living person?",
+      "showName": "Name only",
+      "showYear": "Name and birth year",
+      "showFull": "Name, birth date and birthplace"
     },
     "rights": "I took these photos or have permission to share them, and I am happy for the family admins to publish what I send on this site.",
     "submit": "Send to the family admins",
@@ -77,6 +81,10 @@
       "captcha": "Please complete the check that you are not a robot.",
       "generic": "Something went wrong and your contribution was not sent. Please try again in a moment.",
       "rateLimited": "Too many sends from this connection. Please try again later."
-    }
+    },
+    "sectionAny": "The whole page",
+    "removePhoto": "Remove",
+    "photoAlt": "Photo you chose",
+    "required": "required"
   }
 }

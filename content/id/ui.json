@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "title": "Solien Besena: Menelusuri Warisan Sebuah Keluarga",
+    "description": "Sejarah lengkap keluarga James Peter Subtino Solien (Jimmy Malay) dan klan Solien Besena, dari Asia Tenggara ke Papua Nugini dan Australia.",
+    "ogTitle": "Keluarga Solien — Keturunan Jimmy Malay",
+    "ogDescription": "Sejarah interaktif keluarga Solien Besena — dari kedatangan Jimmy Malay di Papua Nugini pada tahun 1880-an hingga diaspora global masa kini. Jelajahi silsilah keluarga, bukti DNA, lini masa, dan kisah-kisahnya."
+  },
+  "language": {
+    "label": "Bahasa",
+    "draftBanner": "Halaman ini diterjemahkan dengan bantuan komputer dan mungkin berisi kesalahan. Jika Anda penutur bahasa Indonesia, mohon bantu kami memperbaikinya.",
+    "draftBannerLink": "Usulkan terjemahan yang lebih baik",
+    "notTranslatedYet": "Bagian ini belum diterjemahkan, sehingga ditampilkan dalam bahasa Inggris."
+  },
+  "suggest": {
+    "wording": "Usulkan terjemahan yang lebih baik untuk bagian ini"
+  },
+  "cta": {
+    "heading": "Tambahkan ke kisah keluarga",
+    "text": "Punya foto lama, kisah yang diceritakan kakek-nenek Anda, atau ada anggota keluarga yang belum tercantum dalam silsilah? Kirimkan kepada kami. Setiap kiriman diperiksa oleh admin keluarga sebelum ditampilkan di situs ini.",
+    "button": "Bagikan foto, kisah, atau anggota keluarga"
+  },
+  "contribute": {
+    "pageTitle": "Berbagi dengan Solien Besena",
+    "intro": "Kirimkan foto, kisah, koreksi, atau permintaan untuk menambahkan seseorang ke silsilah keluarga. Admin keluarga memeriksa semuanya sebelum ada yang ditampilkan di situs. Tidak ada kiriman Anda yang diterbitkan secara otomatis.",
+    "backToSite": "Kembali ke sejarah keluarga",
+    "typeLegend": "Apa yang ingin Anda bagikan?",
+    "types": {
+      "photo": "Foto",
+      "story": "Kisah atau kenangan",
+      "tree": "Menambahkan atau mengoreksi seseorang di silsilah keluarga",
+      "correction": "Koreksi atas sejarah",
+      "translation": "Terjemahan yang lebih baik"
+    },
+    "yourDetails": "Tentang Anda",
+    "name": "Nama Anda",
+    "relationship": "Apa hubungan Anda dengan keluarga ini? (opsional)",
+    "relationshipHint": "Contoh: cicit Samuel Alphonse Solien",
+    "email": "Email (opsional)",
+    "phone": "Telepon atau WhatsApp (opsional)",
+    "contactHint": "Mohon cantumkan setidaknya satu cara untuk menghubungi Anda, jika kami ingin bertanya.",
+    "title": "Judul singkat",
+    "titleHint": "Contoh: Pernikahan Charlie Solien, 1964",
+    "story": "Kisah atau keterangan Anda",
+    "storyHint": "Siapa yang ada di dalamnya, di mana dan kapan, serta apa pun yang Anda ketahui tentangnya.",
+    "photos": "Foto (opsional, maksimal 5)",
+    "photosHint": "Foto diperkecil di ponsel Anda sebelum dikirim agar hemat kuota. Data lokasi dihapus.",
+    "section": "Bagian halaman yang mana?",
+    "suggestedText": "Usulan terjemahan Anda",
+    "person": {
+      "heading": "Orang yang dimaksud",
+      "fullName": "Nama lengkap",
+      "living": "Apakah orang ini masih hidup?",
+      "livingYes": "Ya, masih hidup",
+      "livingNo": "Tidak, sudah meninggal",
+      "livingUnsure": "Tidak tahu",
+      "consent": "Saya sudah mendapat izin dari orang ini untuk menambahkannya (atau saya orang tua atau walinya).",
+      "livingNote": "Untuk orang yang masih hidup, situs ini hanya menampilkan apa yang mereka setujui di bawah ini, dan tidak menampilkan apa pun tanpa izin mereka.",
+      "born": "Tahun atau tanggal lahir (opsional)",
+      "died": "Tahun atau tanggal meninggal (opsional)",
+      "parents": "Orang tua (nama)",
+      "spouse": "Suami atau istri (opsional)",
+      "notes": "Keterangan lain (opsional)",
+      "show": "Apa yang boleh ditampilkan situs ini tentang orang yang masih hidup ini?",
+      "showName": "Nama saja",
+      "showYear": "Nama dan tahun lahir",
+      "showFull": "Nama, tanggal lahir, dan tempat lahir"
+    },
+    "rights": "Saya sendiri yang mengambil foto-foto ini atau sudah mendapat izin untuk membagikannya, dan saya bersedia admin keluarga menerbitkan kiriman saya di situs ini.",
+    "submit": "Kirim ke admin keluarga",
+    "sending": "Mengirim…",
+    "thanks": "Terima kasih. Kiriman Anda sudah sampai ke admin keluarga. Mereka akan memeriksanya dan mungkin menghubungi Anda jika ada pertanyaan.",
+    "sendAnother": "Kirim yang lain",
+    "errors": {
+      "required": "Mohon isi kolom ini.",
+      "contact": "Mohon cantumkan email atau nomor telepon.",
+      "rights": "Mohon centang kotak ini untuk mengonfirmasi.",
+      "consent": "Untuk orang yang masih hidup, kami perlu izinnya terlebih dahulu.",
+      "tooManyPhotos": "Mohon pilih maksimal 5 foto.",
+      "notImage": "Hanya foto yang dapat dikirim (JPG, PNG, HEIC, atau WebP).",
+      "tooBig": "Foto ini masih terlalu besar meskipun sudah diperkecil.",
+      "captcha": "Mohon selesaikan pemeriksaan bahwa Anda bukan robot.",
+      "generic": "Terjadi kesalahan dan kiriman Anda tidak terkirim. Mohon coba lagi sebentar lagi.",
+      "rateLimited": "Terlalu banyak kiriman dari koneksi ini. Mohon coba lagi nanti."
+    },
+    "sectionAny": "Seluruh halaman",
+    "removePhoto": "Hapus",
+    "photoAlt": "Foto yang Anda pilih",
+    "required": "wajib diisi"
+  }
+}
