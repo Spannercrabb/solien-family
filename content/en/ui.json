@@ -1,0 +1,82 @@
+{
+  "meta": {
+    "title": "The Solien Besena: A Family Heritage Journey",
+    "description": "The complete family history of James Peter Subtino Solien (Jimmy Malay) and the Solien Besena clan, from Southeast Asia to Papua New Guinea and Australia.",
+    "ogTitle": "The Solien Family — Descendants of Jimmy Malay",
+    "ogDescription": "Interactive family history of the Solien Besena — from Jimmy Malay's arrival in Papua New Guinea in the 1880s to today's global diaspora. Explore the family tree, DNA evidence, timeline, and stories."
+  },
+  "language": {
+    "label": "Language",
+    "draftBanner": "This page was translated by computer and may contain mistakes. If you speak this language, please help us fix it.",
+    "draftBannerLink": "Suggest a better wording",
+    "notTranslatedYet": "This section has not been translated yet, so it is shown in English."
+  },
+  "suggest": {
+    "wording": "Suggest a better wording for this section"
+  },
+  "cta": {
+    "heading": "Add to the family story",
+    "text": "Have an old photo, a story your grandparents told, or someone missing from the family tree? Send it to us. Every contribution is checked by a family admin before it appears on this site.",
+    "button": "Share a photo, story or family member"
+  },
+  "contribute": {
+    "pageTitle": "Share with the Solien Besena",
+    "intro": "Send us a photo, a story, a correction, or a request to add someone to the family tree. A family admin checks everything before anything appears on the site. Nothing you send is published automatically.",
+    "backToSite": "Back to the family history",
+    "typeLegend": "What would you like to share?",
+    "types": {
+      "photo": "A photo",
+      "story": "A story or memory",
+      "tree": "Add or correct someone in the family tree",
+      "correction": "A correction to the history",
+      "translation": "A better translation"
+    },
+    "yourDetails": "About you",
+    "name": "Your name",
+    "relationship": "How are you connected to the family? (optional)",
+    "relationshipHint": "For example: great-grandchild of Samuel Alphonse Solien",
+    "email": "Email (optional)",
+    "phone": "Phone or WhatsApp (optional)",
+    "contactHint": "Please give at least one way for us to contact you, in case we have a question.",
+    "title": "Short title",
+    "titleHint": "For example: Wedding of Charlie Solien, 1964",
+    "story": "Your story or description",
+    "storyHint": "Who is in it, where and when, and anything you know about it.",
+    "photos": "Photos (optional, up to 5)",
+    "photosHint": "Photos are made smaller on your phone before sending, to save data. Location details are removed.",
+    "section": "Which part of the page?",
+    "suggestedText": "Your suggested wording",
+    "person": {
+      "heading": "The person",
+      "fullName": "Full name",
+      "living": "Is this person living?",
+      "livingYes": "Yes, living",
+      "livingNo": "No, passed away",
+      "livingUnsure": "Not sure",
+      "consent": "I have this person's permission to add them (or I am their parent or guardian).",
+      "livingNote": "For living people the site only shows a name, never dates, places or photos, and only with their permission.",
+      "born": "Year or date born (optional)",
+      "died": "Year or date passed away (optional)",
+      "parents": "Parents (names)",
+      "spouse": "Husband or wife (optional)",
+      "notes": "Anything else (optional)"
+    },
+    "rights": "I took these photos or have permission to share them, and I am happy for the family admins to publish what I send on this site.",
+    "submit": "Send to the family admins",
+    "sending": "Sending…",
+    "thanks": "Thank you. Your contribution has been sent to the family admins. They will check it and may contact you with questions.",
+    "sendAnother": "Send something else",
+    "errors": {
+      "required": "Please fill in this field.",
+      "contact": "Please give an email or a phone number.",
+      "rights": "Please tick the box to confirm.",
+      "consent": "For a living person we need their permission first.",
+      "tooManyPhotos": "Please choose up to 5 photos.",
+      "notImage": "Only photos can be sent (JPG, PNG, HEIC or WebP).",
+      "tooBig": "This photo is too large even after shrinking it.",
+      "captcha": "Please complete the check that you are not a robot.",
+      "generic": "Something went wrong and your contribution was not sent. Please try again in a moment.",
+      "rateLimited": "Too many sends from this connection. Please try again later."
+    }
+  }
+}

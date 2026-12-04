@@ -1,0 +1,43 @@
+/* Additions for the multilingual + contributions release (2026-12).
+   Built on the heritage tokens in heritage.css: flat fills, pill buttons
+   (the site's existing control shape), sentence case, no new shadows. */
+
+/* ---------- Language bar (top of every page, scrolls away) ---------- */
+.lang-bar{background:var(--umber);color:var(--paper);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;padding:.5rem max(1.4rem,calc((100% - 1140px)/2 + 1.4rem));font-family:var(--font-body);font-size:.95rem}
+.lang-bar-label{color:var(--brass-soft)}
+.lang-bar ul{display:flex;flex-wrap:wrap;align-items:center;list-style:none;gap:.15rem .35rem;margin:0;padding:0}
+.lang-bar li{margin:0;padding:0}
+.lang-bar a{display:inline-block;padding:.3rem .55rem;color:var(--paper);text-decoration:none;border-radius:999px;transition:background .2s var(--ease),color .2s var(--ease)}
+.lang-bar a:hover{background:var(--umber-2);color:var(--brass-soft)}
+.lang-bar a[aria-current="page"]{background:var(--brass-soft);color:var(--umber);font-weight:600}
+.lang-bar a:focus-visible{outline:2px solid var(--brass-soft);outline-offset:2px}
+
+@media (max-width:480px){.lang-bar{gap:.15rem .5rem;padding-top:.4rem;padding-bottom:.4rem;font-size:.92rem}.lang-bar a{padding:.28rem .5rem}}
+
+/* ---------- Machine-translation notice ---------- */
+.draft-banner{background:var(--paper-deep);color:var(--ink);padding:.85rem max(1.4rem,calc((100% - 1140px)/2 + 1.4rem));font-size:1rem;line-height:1.5}
+.draft-banner p{max-width:72ch}
+.draft-banner a{font-weight:600;white-space:nowrap}
+
+/* ---------- Per-section suggestion link ---------- */
+.suggest-link{margin-top:2.2rem;text-align:right;font-size:.95rem;max-width:none!important}
+.cta .suggest-link a{color:var(--brass-soft)}
+.untranslated-note{margin-top:1.6rem;font-style:italic;color:var(--ink-soft)}
+.cta .untranslated-note{color:rgba(247,239,223,.8)}
+
+/* ---------- Pill buttons ---------- */
+.btn-pill{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;font-family:var(--font-body);font-size:1.05rem;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;border:0;transition:background .2s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+.btn-pill:active{transform:translateY(1px)}
+.btn-pill:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.btn-brass{background:var(--brass-soft);color:var(--umber)!important}
+.btn-brass:hover{background:var(--paper);color:var(--umber)}
+.btn-ink{background:var(--umber);color:var(--paper)!important}
+.btn-ink:hover{background:var(--umber-2);color:var(--brass-soft)!important}
+.btn-ink[disabled]{opacity:.6;cursor:progress}
+.btn-quiet{background:var(--paper-deep);color:var(--ink)!important}
+.btn-quiet:hover{background:var(--paper-edge)}
+
+/* ---------- Share call-to-action inside "How you can help" ---------- */
+.share-cta{margin:1.8rem auto .6rem;text-align:center}
+.cta .share-note{font-size:.95rem;color:rgba(247,239,223,.8);margin-bottom:1.6rem}
+.nav-links a.nav-share{color:var(--bark)}
