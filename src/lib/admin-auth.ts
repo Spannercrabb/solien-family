@@ -3,11 +3,11 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { io } from "next/cache";
 import { createServerClient } from "@supabase/ssr";
-import { env } from "./server-env";
+import { adminDb, env } from "./server-env";
 
 // Admin sign-in: Supabase Auth email + password (public sign-ups are off in the
 // project), then a 6-digit code from an authenticator app (TOTP). Being signed in
-// is not enough on its own: the email must be in ADMIN_EMAILS AND the session must
+// is not enough on its own: the email must be in the admins table AND the session must
 // have passed the second step (assurance level aal2). Every admin page and every
 // admin action calls requireAdmin().
 
@@ -39,10 +39,16 @@ export async function adminSession(): Promise<AdminSession> {
   const { data, error } = await supabase.auth.getUser(); // validated by Supabase, not just the cookie
   if (error || !data.user?.email) return { state: "signed-out" };
   const email = data.user.email.toLowerCase();
-  if (!env.adminEmails.includes(email)) return { state: "signed-out" };
+  if (!(await isAllowlisted(email))) return { state: "signed-out" };
   const aal = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
   if (aal.error || aal.data.currentLevel !== "aal2") return { state: "needs-code", email };
   return { state: "ok", email };
+}
+
+/** The admin allowlist (public.admins, service-role only). Fails closed on error. */
+export async function isAllowlisted(email: string): Promise<boolean> {
+  const { data, error } = await adminDb().from("admins").select("email").eq("email", email.toLowerCase()).maybeSingle();
+  return !error && !!data;
 }
 
 export async function currentAdmin(): Promise<string | null> {

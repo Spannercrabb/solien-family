@@ -3,7 +3,7 @@
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { adminDb, BUCKET } from "@/lib/server-env";
-import { authClient, requireAdmin } from "@/lib/admin-auth";
+import { authClient, isAllowlisted, requireAdmin } from "@/lib/admin-auth";
 import { headers } from "next/headers";
 import { passesBotCheck } from "@/lib/bot-check";
 
@@ -25,8 +25,7 @@ export async function signIn(_prev: { error?: string } | undefined, form: FormDa
   const { error } = await supabase.auth.signInWithPassword({ email, password });
   if (error) return { error: "That email and password don't match an admin account." };
   // Signed in but not on the list: sign straight back out.
-  const allowed = (process.env.ADMIN_EMAILS || "").split(",").map((e) => e.trim().toLowerCase());
-  if (!allowed.includes(email)) {
+  if (!(await isAllowlisted(email))) {
     await supabase.auth.signOut();
     return { error: "That email and password don't match an admin account." };
   }

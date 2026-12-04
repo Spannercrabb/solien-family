@@ -17,10 +17,6 @@ export const env = {
   /** Optional: Turnstile is an extra layer on top of Vercel BotID. */
   get turnstileSecret() { return process.env.TURNSTILE_SECRET_KEY || ""; },
   get ipHashSalt() { return need("IP_HASH_SALT"); },
-  /** Lower-case emails allowed into /admin, comma-separated. */
-  get adminEmails() {
-    return (process.env.ADMIN_EMAILS || "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean);
-  },
 };
 
 export const BUCKET = "contributions";
