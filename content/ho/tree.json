@@ -1,0 +1,762 @@
+{
+ "root": {
+  "id": "jimmy",
+  "name": "James Peter Subtino Solien",
+  "sub": "Jimmy Malay (c.1853-1923)",
+  "type": "patriarch",
+  "children": [
+   {
+    "id": "biria",
+    "name": "Biria Veidiho",
+    "sub": "Adavana 1 — Motu, Tatana Island",
+    "type": "wife",
+    "children": [
+     {
+      "id": "maona",
+      "name": "Maona/Mauna Solien",
+      "sub": "vara 1877/~1884, headava Jack Lotai",
+      "type": "daughter"
+     },
+     {
+      "id": "louisa",
+      "name": "Louisa Mary Solien",
+      "sub": "vara 1887/1892, mase 1927, headava Gorogo",
+      "type": "daughter"
+     },
+     {
+      "id": "george_kevin",
+      "name": "George Kevin Solien",
+      "sub": "vara 1891, mase 1930 — adavana 4",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "joan",
+        "name": "Joan of Arc (Jonavac) Solien",
+        "sub": "vara ~1913 (sinana Gahusi Kino)",
+        "type": "daughter"
+       },
+       {
+        "id": "helen_mary",
+        "name": "Helen Mary Solien",
+        "sub": "vara 1910 (sinana T.S. Sariman)",
+        "type": "daughter"
+       },
+       {
+        "id": "helen_savisa_s",
+        "name": "Helen Savisa Solien",
+        "sub": "vara 1918 (sinana T.S. Sariman)",
+        "type": "daughter"
+       },
+       {
+        "id": "dick",
+        "name": "Dick Solien",
+        "sub": "vara 1910, mase Brisbane",
+        "type": "son",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "agnes_mary_d",
+          "name": "Agnes Mary Daihanai Solien",
+          "sub": "1937-2022, headava E. English",
+          "type": "daughter"
+         },
+         {
+          "id": "anna_imelda_d",
+          "name": "Anna Imelda Solien",
+          "sub": "1939-2022, Gympie",
+          "type": "daughter"
+         },
+         {
+          "id": "margaret_esther",
+          "name": "Margaret Esther Solien",
+          "sub": "",
+          "type": "daughter"
+         },
+         {
+          "id": "mare",
+          "name": "Mare Solien",
+          "sub": "",
+          "type": "daughter"
+         },
+         {
+          "id": "george_d",
+          "name": "George Solien",
+          "sub": "",
+          "type": "son"
+         },
+         {
+          "id": "steven_d",
+          "name": "Steven Solien",
+          "sub": "",
+          "type": "son"
+         },
+         {
+          "id": "julie_d",
+          "name": "Julie Solien",
+          "sub": "mase 2021",
+          "type": "daughter"
+         }
+        ]
+       },
+       {
+        "id": "imelda_gk",
+        "name": "Imelda Solien",
+        "sub": "vara 1920, headava Saia Elly",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "john_elly",
+          "name": "John Robert Elly",
+          "sub": "vara 1939",
+          "type": "son"
+         },
+         {
+          "id": "veronica_elly",
+          "name": "Veronica Lillian Elly",
+          "sub": "vara 1941",
+          "type": "daughter"
+         },
+         {
+          "id": "anthony_elly",
+          "name": "Anthony Francis Elly",
+          "sub": "vara 1945",
+          "type": "son"
+         },
+         {
+          "id": "albert_elly",
+          "name": "Albert David Elly",
+          "sub": "vara 1950",
+          "type": "son"
+         }
+        ]
+       },
+       {
+        "id": "anna_m",
+        "name": "Anna Madeleine Solien",
+        "sub": "1922-2012, Love/Oberleuter",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "margaret_love",
+          "name": "Margaret Love",
+          "sub": "vara 1945",
+          "type": "daughter"
+         },
+         {
+          "id": "james_love",
+          "name": "James Alexander Love",
+          "sub": "vara 1948",
+          "type": "son"
+         },
+         {
+          "id": "john_love",
+          "name": "John William Love",
+          "sub": "vara 1950",
+          "type": "son"
+         },
+         {
+          "id": "mary_v_love",
+          "name": "Mary Violet Love",
+          "sub": "vara 1951, Brisbane",
+          "type": "daughter"
+         },
+         {
+          "id": "patrick_love",
+          "name": "Patrick Daniel Love",
+          "sub": "vara 1954",
+          "type": "son"
+         },
+         {
+          "id": "raymond_love",
+          "name": "Raymond Geoffrey Love",
+          "sub": "vara 1957",
+          "type": "son"
+         },
+         {
+          "id": "miriel_love",
+          "name": "Miriel Isabelle Love",
+          "sub": "vara 1962",
+          "type": "daughter"
+         }
+        ]
+       },
+       {
+        "id": "francis_g",
+        "name": "Francis George Solien",
+        "sub": "vara 1924, headava J.W. Temby",
+        "type": "son",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "justine_s",
+          "name": "Justine Solien",
+          "sub": "vara 1958",
+          "type": "daughter"
+         },
+         {
+          "id": "george_d_s",
+          "name": "George Douglas Solien",
+          "sub": "vara 1960",
+          "type": "son"
+         },
+         {
+          "id": "margaret_m_s",
+          "name": "Margaret Mary Solien",
+          "sub": "vara 1962",
+          "type": "daughter"
+         },
+         {
+          "id": "james_m_s",
+          "name": "James Maxwell Solien",
+          "sub": "vara 1963",
+          "type": "son"
+         },
+         {
+          "id": "fabian_s",
+          "name": "Fabian Geoffrey Solien",
+          "sub": "vara 1965",
+          "type": "son"
+         },
+         {
+          "id": "rodney_s",
+          "name": "Rodney Cliff Solien",
+          "sub": "vara 1968",
+          "type": "son"
+         },
+         {
+          "id": "madeline_a_s",
+          "name": "Madeline Anna Solien",
+          "sub": "vara 1972, headava B. Suruman",
+          "type": "daughter"
+         }
+        ]
+       },
+       {
+        "id": "stanley_g",
+        "name": "Stanley George Solien",
+        "sub": "vara 1926, adavana 3, natuna 11",
+        "type": "son",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "eliz_c_s",
+          "name": "Elizabeth Cecilia Solien",
+          "sub": "1947-1998",
+          "type": "daughter"
+         },
+         {
+          "id": "andrew_d_s",
+          "name": "Andrew David Solien",
+          "sub": "vara 1949",
+          "type": "son"
+         },
+         {
+          "id": "dulcie_s",
+          "name": "Dulcie Solien",
+          "sub": "vara 1954",
+          "type": "daughter"
+         },
+         {
+          "id": "francis_s2",
+          "name": "Francis Solien",
+          "sub": "vara 1956",
+          "type": "son"
+         },
+         {
+          "id": "albert_d_s",
+          "name": "Albert Donald Solien",
+          "sub": "vara 1953",
+          "type": "son"
+         },
+         {
+          "id": "clarence_s",
+          "name": "Clarence James Solien",
+          "sub": "vara 1960",
+          "type": "son"
+         },
+         {
+          "id": "dennis_s",
+          "name": "Dennis Paddy Solien",
+          "sub": "vara 1962",
+          "type": "son"
+         },
+         {
+          "id": "mary_e_s",
+          "name": "Mary Eileen Solien",
+          "sub": "vara 1964",
+          "type": "daughter"
+         },
+         {
+          "id": "alfred_s",
+          "name": "Alfred Lawrence Solien",
+          "sub": "vara 1965",
+          "type": "son"
+         },
+         {
+          "id": "mark_s",
+          "name": "Mark Roland Solien",
+          "sub": "vara 1967",
+          "type": "son"
+         },
+         {
+          "id": "michaelene_s",
+          "name": "Michaelene Rose Solien",
+          "sub": "vara 1970",
+          "type": "daughter"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "margaret_may",
+      "name": "Margaret Mary Solien",
+      "sub": "vara 1890/1895, mase 1946, headava Arua",
+      "type": "daughter"
+     },
+     {
+      "id": "james_alexis",
+      "name": "James (Jim) Alexis Solien",
+      "sub": "vara 1892, mase 1953",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "mary_t_ja",
+        "name": "Mary Theresa Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "marcella_ja",
+        "name": "Marcella Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "agnes_ja",
+        "name": "Agnes Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "rita_ja",
+        "name": "Rita Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "nellie",
+        "name": "Nellie Solien",
+        "sub": "vara 1925, headava Peter Sariman",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "jim_alex_s",
+          "name": "James (Jim) Alex Sariman",
+          "sub": "vara 1947",
+          "type": "son"
+         },
+         {
+          "id": "rosemary_s",
+          "name": "Rosemary Elizabeth Sariman",
+          "sub": "vara 1950",
+          "type": "daughter"
+         },
+         {
+          "id": "anthony_a_s",
+          "name": "Anthony Archie Sariman",
+          "sub": "vara 1953",
+          "type": "son"
+         },
+         {
+          "id": "peter_l_s",
+          "name": "Peter Laurence Sariman",
+          "sub": "vara 1954",
+          "type": "son"
+         },
+         {
+          "id": "clarence_sar",
+          "name": "Clarence Sariman",
+          "sub": "vara 1956",
+          "type": "son"
+         },
+         {
+          "id": "josephine_sar",
+          "name": "Josephine Sariman",
+          "sub": "vara 1959",
+          "type": "daughter"
+         },
+         {
+          "id": "gloria_m_sar",
+          "name": "Gloria Maureen Sariman",
+          "sub": "vara 1960",
+          "type": "daughter"
+         },
+         {
+          "id": "allan_c_sar",
+          "name": "Allan Christifore Sariman",
+          "sub": "vara 1964",
+          "type": "son"
+         }
+        ]
+       },
+       {
+        "id": "louisa_ja",
+        "name": "Louisa Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "perpetual_ja",
+        "name": "Perpetual Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "maureen_ja",
+        "name": "Maureen Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "marymeme_ja",
+        "name": "Mary Meme Solien",
+        "sub": "",
+        "type": "daughter"
+       }
+      ]
+     },
+     {
+      "id": "marina",
+      "name": "Marina Elizabeth Mary Solien",
+      "sub": "vara 1894/1896, mase 1968",
+      "type": "daughter"
+     },
+     {
+      "id": "charlie",
+      "name": "Charlie Solien",
+      "sub": "vara 1897, headava H.S. Sariman",
+      "type": "son"
+     },
+     {
+      "id": "vivian",
+      "name": "Vivian Joseph Solien",
+      "sub": "vara 1899/1900, mase 1969",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "philomena_v",
+        "name": "Philomena Solien",
+        "sub": "vara 1921, headava Kadio Sariman",
+        "type": "daughter"
+       }
+      ]
+     },
+     {
+      "id": "theresa",
+      "name": "Theresa Solien",
+      "sub": "vara 1898, headava G.M. Sariman",
+      "type": "daughter",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "sam_henry",
+        "name": "Sam Henry Sariman",
+        "sub": "vara 1927, natuna 10",
+        "type": "son"
+       },
+       {
+        "id": "joseph_allan",
+        "name": "Joseph Allan Sariman",
+        "sub": "vara 1929, natuna 6",
+        "type": "son"
+       },
+       {
+        "id": "peter_george",
+        "name": "Peter George Sariman",
+        "sub": "vara 1933, natuna 7",
+        "type": "son"
+       },
+       {
+        "id": "maisie",
+        "name": "Maisie Imelda Sariman",
+        "sub": "vara 1935, headava (1) C.R. Whitfield, (2) L. Price",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "george_r_w",
+          "name": "George Richard Whitfield",
+          "sub": "vara 1952",
+          "type": "son"
+         },
+         {
+          "id": "reg_w",
+          "name": "Reginald John Whitfield",
+          "sub": "vara 1953",
+          "type": "son"
+         },
+         {
+          "id": "neville_w",
+          "name": "Neville Ernest Whitfield",
+          "sub": "vara 1955",
+          "type": "son"
+         },
+         {
+          "id": "phillip_w",
+          "name": "Phillip Graham Whitfield",
+          "sub": "vara 1957",
+          "type": "son"
+         },
+         {
+          "id": "angeline_w",
+          "name": "Angeline Rose Ann Whitfield",
+          "sub": "vara 1959",
+          "type": "daughter"
+         },
+         {
+          "id": "charles_r_w",
+          "name": "Charles Rodney Whitfield",
+          "sub": "vara 1962, Koki",
+          "type": "son"
+         },
+         {
+          "id": "sharon_w",
+          "name": "Sharon Whitfield",
+          "sub": "vara 1964",
+          "type": "daughter"
+         },
+         {
+          "id": "leslie_p",
+          "name": "Leslie Price Jr",
+          "sub": "vara: diba lasi; tamana Leslie Price",
+          "type": "son"
+         }
+        ]
+       },
+       {
+        "id": "jack_sar",
+        "name": "Jack Sariman",
+        "sub": "vara 1939, natuna 5",
+        "type": "son"
+       },
+       {
+        "id": "rose_louisa",
+        "name": "Rose Louisa Sariman",
+        "sub": "vara 1941, Fabila bese",
+        "type": "daughter"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "daihanai",
+    "name": "Daihanai Veidiho",
+    "sub": "Adavana 2 — Motu, Tatana Island",
+    "type": "wife",
+    "children": [
+     {
+      "id": "edress",
+      "name": "Edress (Edward) Solien",
+      "sub": "vara 1888",
+      "type": "son"
+     },
+     {
+      "id": "josephine",
+      "name": "Josephine Solien",
+      "sub": "vara 1892, headava Iorive/Yorive",
+      "type": "daughter"
+     },
+     {
+      "id": "keven_sogo",
+      "name": "Keven Sogo Solien",
+      "sub": "vara 1892, mase 1958",
+      "type": "son"
+     },
+     {
+      "id": "samuel_a",
+      "name": "Samuel Alphonse Solien",
+      "sub": "vara 1891, headava T.S. Sariman",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "keven_sa",
+        "name": "Keven Solien",
+        "sub": "vara 1911, mase 1980, natuna 8",
+        "type": "son"
+       },
+       {
+        "id": "charles_sa",
+        "name": "Charles Solien",
+        "sub": "vara 1913, mase 1957, natuna 5",
+        "type": "son"
+       },
+       {
+        "id": "lucy_mary",
+        "name": "Lucy Mary Solien",
+        "sub": "vara 1915, Gallaher bese",
+        "type": "daughter"
+       },
+       {
+        "id": "vincent_p",
+        "name": "Vincent Patrick Solien",
+        "sub": "vara 1918, mase 1997, natuna 12",
+        "type": "son"
+       },
+       {
+        "id": "sebastian_o",
+        "name": "Sebastian Okitau Solien",
+        "sub": "vara 1921, mase 1994, natuna 11",
+        "type": "son"
+       },
+       {
+        "id": "john_f",
+        "name": "John Francis Solien",
+        "sub": "vara 1924, mase 1984, natuna 9",
+        "type": "son"
+       },
+       {
+        "id": "baia_s",
+        "name": "Baia Samuel Gabriel Solien",
+        "sub": "vara 1933, natuna 9",
+        "type": "son"
+       }
+      ]
+     },
+     {
+      "id": "philomena_m",
+      "name": "Philomena Mary Solien",
+      "sub": "vara 1899, headava Kassman",
+      "type": "daughter"
+     },
+     {
+      "id": "agnes_d",
+      "name": "Agnes Daihanai Solien",
+      "sub": "vara 1900, mase 1973, headava English",
+      "type": "daughter"
+     },
+     {
+      "id": "lucy_c",
+      "name": "Lucy Cecelia Solien",
+      "sub": "vara 1906, headava J.V. Sariman",
+      "type": "daughter",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "alphonse_sar",
+        "name": "Alphonse Sariman",
+        "sub": "vara 1922",
+        "type": "son"
+       },
+       {
+        "id": "eugene_sar",
+        "name": "Eugene Sariman",
+        "sub": "vara 1923",
+        "type": "son"
+       },
+       {
+        "id": "martha_sar",
+        "name": "Martha Sariman",
+        "sub": "vara 1924",
+        "type": "daughter"
+       },
+       {
+        "id": "edward_sar",
+        "name": "Edward Sariman",
+        "sub": "vara 1926, natuna 10",
+        "type": "son"
+       },
+       {
+        "id": "joseph_sar",
+        "name": "Joseph Sariman",
+        "sub": "vara 1928",
+        "type": "son"
+       },
+       {
+        "id": "gerard_sar",
+        "name": "Gerard Sariman",
+        "sub": "vara 1934, natuna 5",
+        "type": "son"
+       },
+       {
+        "id": "francis_sar",
+        "name": "Francis Sariman",
+        "sub": "vara 1936",
+        "type": "son"
+       },
+       {
+        "id": "anastasius_sar",
+        "name": "Anastasius A. Sariman",
+        "sub": "vara 1938, natuna 8",
+        "type": "son"
+       }
+      ]
+     },
+     {
+      "id": "vincent_sol",
+      "name": "Vincent Solien",
+      "sub": "vara 1906 (maragi neganai ia mase)",
+      "type": "son"
+     },
+     {
+      "id": "madeline_sol",
+      "name": "Madeline Solien",
+      "sub": "vara 1908",
+      "type": "daughter"
+     },
+     {
+      "id": "nicholas_sol",
+      "name": "Nicholas Solien",
+      "sub": "vara 1910 (maragi neganai ia mase)",
+      "type": "son"
+     }
+    ]
+   }
+  ]
+ },
+ "marriageLinks": [
+  {
+   "from": "theresa",
+   "to": "samuel_a",
+   "label": "George Michael Sariman bona Theresa idia headava; ia be Sariman Kadio ena varavara"
+  },
+  {
+   "from": "keven_sogo",
+   "to": "charlie",
+   "label": "Helen Savisa Sariman be idia rua ida ia headava"
+  },
+  {
+   "from": "george_kevin",
+   "to": "samuel_a",
+   "label": "Theresa Sukira Sariman be idia rua ida ia headava"
+  },
+  {
+   "from": "nellie",
+   "to": "samuel_a",
+   "label": "Nellie bona Peter Sariman idia headava (Sariman bese)"
+  },
+  {
+   "from": "lucy_c",
+   "to": "theresa",
+   "label": "Idia rua be Sariman Kadio ena tubuna ida idia headava"
+  },
+  {
+   "from": "philomena_v",
+   "to": "theresa",
+   "label": "Philomena bona Kadio Sariman idia headava"
+  }
+ ],
+ "ui": {
+  "clickToExpand": "Click: ma haida oi itaia",
+  "clickToCollapse": "Click: oi hunia",
+  "home": "Ginigunana"
+ }
+}
