@@ -11,5 +11,6 @@ if (!local) initBotId({
   protect: [
     { path: "/api/contribute", method: "POST" },
     { path: "/admin/login", method: "POST" }, // the sign-in server action posts to its page
+    { path: "/admin/mfa", method: "POST" }, // second-step set-up and code check
   ],
 });
