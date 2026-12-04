@@ -56,30 +56,37 @@ export async function verifyCode(_prev: { error?: string } | undefined, form: Fo
   const userId = u.user?.id;
   if (!userId) redirect("/admin/login");
 
-  const db = adminDb();
-  const since = new Date(Date.now() - WINDOW_MS).toISOString();
-  const recent = await db.from("admin_mfa_failures").select("id", { count: "exact", head: true }).eq("user_id", userId).gte("at", since);
-  if (recent.error) return { error: "Couldn't check the code right now. Try again in a minute." }; // fail closed
-  if ((recent.count ?? 0) >= MAX_FAILURES) {
-    await supabase.auth.signOut();
-    return { error: "Too many wrong codes. Sign-in is paused for 15 minutes, and Dom has been alerted." };
-  }
-
   const factorId = String(form.get("factorId") || "");
   const code = String(form.get("code") || "").replace(/\s+/g, "");
   if (!/^\d{6}$/.test(code)) return { error: "Enter the 6-digit code from your authenticator app." };
   const factors = await supabase.auth.mfa.listFactors();
   const own = factors.data?.all.some((f) => f.id === factorId && f.factor_type === "totp");
   if (!own) return { error: "That set-up has expired. Reload the page and start again." };
+
+  // Record the attempt BEFORE checking the code, so simultaneous requests can't all
+  // slip in under the limit; a correct code deletes its own record afterwards.
+  // Any database error refuses the attempt (fail closed).
+  const db = adminDb();
+  const attempt = await db.from("admin_mfa_failures").insert({ user_id: userId }).select("id").single();
+  if (attempt.error || !attempt.data) return { error: "Couldn't check the code right now. Try again in a minute." };
+  const since = new Date(Date.now() - WINDOW_MS).toISOString();
+  const recent = await db.from("admin_mfa_failures").select("id", { count: "exact", head: true }).eq("user_id", userId).gte("at", since);
+  if (recent.error) return { error: "Couldn't check the code right now. Try again in a minute." };
+  const used = recent.count ?? MAX_FAILURES + 1; // includes this attempt
+  if (used > MAX_FAILURES) {
+    await supabase.auth.signOut();
+    redirect("/admin/login?locked=1");
+  }
+
   const res = await supabase.auth.mfa.challengeAndVerify({ factorId, code });
   if (res.error) {
-    await db.from("admin_mfa_failures").insert({ user_id: userId });
-    const left = MAX_FAILURES - (recent.count ?? 0) - 1;
+    const left = MAX_FAILURES - used;
     if (left <= 0) {
       await supabase.auth.signOut();
-      return { error: "Too many wrong codes. Sign-in is paused for 15 minutes, and Dom has been alerted." };
+      redirect("/admin/login?locked=1");
     }
     return { error: `That code didn't work (${left} ${left === 1 ? "try" : "tries"} left). Codes change every 30 seconds: use the current one.` };
   }
+  await db.from("admin_mfa_failures").delete().eq("id", attempt.data.id); // a correct code isn't a failure
   redirect("/admin");
 }

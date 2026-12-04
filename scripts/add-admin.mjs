@@ -55,9 +55,14 @@ if (statusOnly) {
   }
   for (const e of allow) console.log(`${e}  allowed: yes  (no account yet)`);
 } else if (args.includes("--remove")) {
-  await api("DELETE", `/rest/v1/admins?email=eq.${encodeURIComponent(email)}`);
-  console.log(`${email} removed from the admin allowlist: access ends on their next request.`);
-  console.log("Their sign-in account still exists (harmless without the allowlist); delete it in Supabase if wanted.");
+  const gone = await api("DELETE", `/rest/v1/admins?email=eq.${encodeURIComponent(email)}`, undefined, { Prefer: "return=representation" });
+  if (!gone || gone.length === 0) {
+    console.error(`${email} was NOT on the admin allowlist: nothing removed. Check the spelling with --status.`);
+    process.exitCode = 1;
+  } else {
+    console.log(`${email} removed from the admin allowlist: access ends on their next request.`);
+    console.log("Their sign-in account still exists (harmless without the allowlist); delete it in Supabase if wanted.");
+  }
 } else {
   await addAdmin();
 }
