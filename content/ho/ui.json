@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Solien Besena: Bese ena Sivarai Gunana",
+    "description": "James Peter Subtino Solien (Jimmy Malay) bona Solien Besena iduhu edia sivarai iboudiai, Southeast Asia amo, Papua New Guinea bona Australia dekenai.",
+    "ogTitle": "Solien Bese — Jimmy Malay ena Tubuna",
+    "ogDescription": "Solien Besena edia sivarai: 1880s ai Jimmy Malay be Papua New Guinea dekenai ia mai, ela bona hari, ena tubuna be tanobada ena gabu idauidau ai idia noho. Family tree, DNA, lagani bona sivarai oi itaia."
+  },
+  "language": {
+    "label": "Gado",
+    "draftBanner": "Computer ese inai revareva be Hiri Motu gado dekenai ia giroa. Reana kerere haida ia noho. Bema inai gado oi diba, mani ai oi durua, kerere oi hamaoromaoroa.",
+    "draftBannerLink": "Hereva namo herea oi henia",
+    "notTranslatedYet": "Inai kahana be do idia giroa lasi, unai dainai English ai oi itaia."
+  },
+  "suggest": {
+    "wording": "Inai kahana totona hereva namo herea oi henia"
+  },
+  "cta": {
+    "heading": "Bese ena sivarai dekenai oi atoa",
+    "text": "Laulau gunana ta, emu tubuna idia hereva henia sivarai ta, eiava bese tauna ta family tree ai ia noho lasi? Mani ai dekenai oi siaia. Gau iboudiai oi siaia be bese ena admin ta ese ia itaia guna, bena inai website ai ia hedinarai.",
+    "button": "Laulau, sivarai eiava bese tauna ta oi siaia"
+  },
+  "contribute": {
+    "pageTitle": "Solien Besena dekenai oi siaia",
+    "intro": "Laulau ta, sivarai ta, kerere ta oi hamaoromaoroa, eiava family tree dekenai tauna ta oi atoa ura, ai dekenai oi siaia. Bese ena admin ta ese gau iboudiai ia itaia guna, bena website ai ia hedinarai. Gau oi siaia be ia sibona website ai ia hedinarai lasi.",
+    "backToSite": "Bese ena sivarai dekenai lou",
+    "typeLegend": "Dahaka oi siaia ura?",
+    "types": {
+      "photo": "Laulau ta",
+      "story": "Sivarai ta, eiava oi laloa lou gauna ta",
+      "tree": "Family tree dekenai tauna ta oi atoa eiava oi hamaoromaoroa",
+      "correction": "Sivarai ai kerere ta oi hamaoromaoroa",
+      "translation": "Hiri Motu hereva namo herea"
+    },
+    "yourDetails": "Oi sibona",
+    "name": "Emu ladana",
+    "relationship": "Edena bamona oi be inai bese ena tauna? (bema oi ura)",
+    "relationshipHint": "Hegeregere inai: Samuel Alphonse Solien ena tubuna ena natuna",
+    "email": "Email (bema oi ura)",
+    "phone": "Phone eiava WhatsApp (bema oi ura)",
+    "contactHint": "Mani dala ta oi henia, bena ai ese oi dekenai ai hereva diba, bema henanadai ta ai abia.",
+    "title": "Ladana kwadogi",
+    "titleHint": "Hegeregere inai: Charlie Solien ena headava, 1964",
+    "story": "Emu sivarai, eiava unai gau oi herevalaia",
+    "storyHint": "Daika idia noho, edeseni bona edana negai, bona gau iboudiai oi diba.",
+    "photos": "Laulau (bema oi ura, 5 ela bona)",
+    "photosHint": "Oi siaia lasi neganai, emu phone ese laulau ia hamaragia, data ia naria totona. Gabu ena sivarai be idia kokia.",
+    "section": "Revareva ena edena kahana?",
+    "suggestedText": "Emu hereva matamata",
+    "person": {
+      "heading": "Inai tauna",
+      "fullName": "Ladana iboudiai",
+      "living": "Inai tauna be ia mauri noho?",
+      "livingYes": "Oibe, ia mauri noho",
+      "livingNo": "Lasi, ia mase vada",
+      "livingUnsure": "Lau diba lasi",
+      "consent": "Inai tauna ese ia gwau namo, lau ese ia lau atoa totona (eiava lau be ena sinana, ena tamana, eiava ia naria tauna).",
+      "livingNote": "Tau mauri ta totona, website ese henunai ia gwau namo gaudia sibona ia hahedinaraia. Ia gwau namo lasi neganai, gau ta ia hahedinaraia lasi.",
+      "born": "Lagani eiava dina ia vara (bema oi ura)",
+      "died": "Lagani eiava dina ia mase (bema oi ura)",
+      "parents": "Sinana bona tamana (ladadia)",
+      "spouse": "Adavana (bema oi ura)",
+      "notes": "Gau ma haida (bema oi ura)",
+      "show": "Inai tau mauri ena dahaka website ese ia hahedinaraia diba?",
+      "showName": "Ladana sibona",
+      "showYear": "Ladana bona ia vara lagani",
+      "showFull": "Ladana, ia vara dina, bona ia vara gabuna"
+    },
+    "rights": "Lau ese inai laulau lau abia, eiava idia gwau namo lau ese lau siaia totona. Bona lau moale, bese ena admin ese gau lau siaia be inai website ai idia atoa.",
+    "submit": "Bese ena admin dekenai siaia",
+    "sending": "Ia siaia noho…",
+    "thanks": "Tanikiu. Emu gau be bese ena admin dekenai ia lao vada. Idia ese do idia itaia, bona reana henanadai haida totona oi dekenai do idia hereva.",
+    "sendAnother": "Gau ma ta siaia",
+    "errors": {
+      "required": "Mani inai gabu oi hahonua.",
+      "contact": "Mani email eiava phone namba ta oi henia.",
+      "rights": "Mani box ai tick oi atoa, oi gwau namo totona.",
+      "consent": "Tau mauri ta totona, ia ese ia gwau namo guna be namo.",
+      "tooManyPhotos": "Mani laulau 5 ela bona oi abia.",
+      "notImage": "Laulau sibona oi siaia diba (JPG, PNG, HEIC eiava WebP).",
+      "tooBig": "Inai laulau be ia bada herea, ia hamaragia murinai danu.",
+      "captcha": "Ai ena matamata ese ia itaia diba lasi taunimanima ta ese ia siaia. Mani inai rau oi abia lou, bona oi karaia lou.",
+      "generic": "Gau ta ia kerere, bona emu gau be ia lao lasi. Mani gabeai sisina oi karaia lou.",
+      "rateLimited": "Inai connection amo gau momo herea idia siaia. Mani gabeai oi karaia lou.",
+      "invalid": "Inai be ia maoro lasi bamona. Mani oi itaia lou."
+    },
+    "sectionAny": "Revareva iboudiai",
+    "removePhoto": "Kokia",
+    "photoAlt": "Oi abia laulau",
+    "required": "ita ura",
+    "privacy": "Famili ena admin sibona ese oiemu kontak idia itaia diba, bona oa siaia gaudia idia henanadai totona sibona idia gaukaralaia. Bema oi ura gauna ta oa siaia idia kokia, inai fom amo hereva oi siaia, bona admin ese do idia kokia."
+  }
+}

@@ -1,0 +1,762 @@
+{
+ "root": {
+  "id": "jimmy",
+  "name": "James Peter Subtino Solien",
+  "sub": "Jimmy Malay (±1853-1923)",
+  "type": "patriarch",
+  "children": [
+   {
+    "id": "biria",
+    "name": "Biria Veidiho",
+    "sub": "Istri 1 — Motu, Pulau Tatana",
+    "type": "wife",
+    "children": [
+     {
+      "id": "maona",
+      "name": "Maona/Mauna Solien",
+      "sub": "l. 1877/~1884, m. Jack Lotai",
+      "type": "daughter"
+     },
+     {
+      "id": "louisa",
+      "name": "Louisa Mary Solien",
+      "sub": "l. 1887/1892, w. 1927, m. Gorogo",
+      "type": "daughter"
+     },
+     {
+      "id": "george_kevin",
+      "name": "George Kevin Solien",
+      "sub": "l. 1891, w. 1930 — 4 istri",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "joan",
+        "name": "Joan of Arc (Jonavac) Solien",
+        "sub": "l. ~1913 (dari Gahusi Kino)",
+        "type": "daughter"
+       },
+       {
+        "id": "helen_mary",
+        "name": "Helen Mary Solien",
+        "sub": "l. 1910 (dari T.S. Sariman)",
+        "type": "daughter"
+       },
+       {
+        "id": "helen_savisa_s",
+        "name": "Helen Savisa Solien",
+        "sub": "l. 1918 (dari T.S. Sariman)",
+        "type": "daughter"
+       },
+       {
+        "id": "dick",
+        "name": "Dick Solien",
+        "sub": "l. 1910, w. di Brisbane",
+        "type": "son",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "agnes_mary_d",
+          "name": "Agnes Mary Daihanai Solien",
+          "sub": "1937-2022, m. E. English",
+          "type": "daughter"
+         },
+         {
+          "id": "anna_imelda_d",
+          "name": "Anna Imelda Solien",
+          "sub": "1939-2022, Gympie",
+          "type": "daughter"
+         },
+         {
+          "id": "margaret_esther",
+          "name": "Margaret Esther Solien",
+          "sub": "",
+          "type": "daughter"
+         },
+         {
+          "id": "mare",
+          "name": "Mare Solien",
+          "sub": "",
+          "type": "daughter"
+         },
+         {
+          "id": "george_d",
+          "name": "George Solien",
+          "sub": "",
+          "type": "son"
+         },
+         {
+          "id": "steven_d",
+          "name": "Steven Solien",
+          "sub": "",
+          "type": "son"
+         },
+         {
+          "id": "julie_d",
+          "name": "Julie Solien",
+          "sub": "w. 2021",
+          "type": "daughter"
+         }
+        ]
+       },
+       {
+        "id": "imelda_gk",
+        "name": "Imelda Solien",
+        "sub": "l. 1920, m. Saia Elly",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "john_elly",
+          "name": "John Robert Elly",
+          "sub": "l. 1939",
+          "type": "son"
+         },
+         {
+          "id": "veronica_elly",
+          "name": "Veronica Lillian Elly",
+          "sub": "l. 1941",
+          "type": "daughter"
+         },
+         {
+          "id": "anthony_elly",
+          "name": "Anthony Francis Elly",
+          "sub": "l. 1945",
+          "type": "son"
+         },
+         {
+          "id": "albert_elly",
+          "name": "Albert David Elly",
+          "sub": "l. 1950",
+          "type": "son"
+         }
+        ]
+       },
+       {
+        "id": "anna_m",
+        "name": "Anna Madeleine Solien",
+        "sub": "1922-2012, Love/Oberleuter",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "margaret_love",
+          "name": "Margaret Love",
+          "sub": "l. 1945",
+          "type": "daughter"
+         },
+         {
+          "id": "james_love",
+          "name": "James Alexander Love",
+          "sub": "l. 1948",
+          "type": "son"
+         },
+         {
+          "id": "john_love",
+          "name": "John William Love",
+          "sub": "l. 1950",
+          "type": "son"
+         },
+         {
+          "id": "mary_v_love",
+          "name": "Mary Violet Love",
+          "sub": "l. 1951, Brisbane",
+          "type": "daughter"
+         },
+         {
+          "id": "patrick_love",
+          "name": "Patrick Daniel Love",
+          "sub": "l. 1954",
+          "type": "son"
+         },
+         {
+          "id": "raymond_love",
+          "name": "Raymond Geoffrey Love",
+          "sub": "l. 1957",
+          "type": "son"
+         },
+         {
+          "id": "miriel_love",
+          "name": "Miriel Isabelle Love",
+          "sub": "l. 1962",
+          "type": "daughter"
+         }
+        ]
+       },
+       {
+        "id": "francis_g",
+        "name": "Francis George Solien",
+        "sub": "l. 1924, m. J.W. Temby",
+        "type": "son",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "justine_s",
+          "name": "Justine Solien",
+          "sub": "l. 1958",
+          "type": "daughter"
+         },
+         {
+          "id": "george_d_s",
+          "name": "George Douglas Solien",
+          "sub": "l. 1960",
+          "type": "son"
+         },
+         {
+          "id": "margaret_m_s",
+          "name": "Margaret Mary Solien",
+          "sub": "l. 1962",
+          "type": "daughter"
+         },
+         {
+          "id": "james_m_s",
+          "name": "James Maxwell Solien",
+          "sub": "l. 1963",
+          "type": "son"
+         },
+         {
+          "id": "fabian_s",
+          "name": "Fabian Geoffrey Solien",
+          "sub": "l. 1965",
+          "type": "son"
+         },
+         {
+          "id": "rodney_s",
+          "name": "Rodney Cliff Solien",
+          "sub": "l. 1968",
+          "type": "son"
+         },
+         {
+          "id": "madeline_a_s",
+          "name": "Madeline Anna Solien",
+          "sub": "l. 1972, m. B. Suruman",
+          "type": "daughter"
+         }
+        ]
+       },
+       {
+        "id": "stanley_g",
+        "name": "Stanley George Solien",
+        "sub": "l. 1926, 3 istri, 11 anak",
+        "type": "son",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "eliz_c_s",
+          "name": "Elizabeth Cecilia Solien",
+          "sub": "1947-1998",
+          "type": "daughter"
+         },
+         {
+          "id": "andrew_d_s",
+          "name": "Andrew David Solien",
+          "sub": "l. 1949",
+          "type": "son"
+         },
+         {
+          "id": "dulcie_s",
+          "name": "Dulcie Solien",
+          "sub": "l. 1954",
+          "type": "daughter"
+         },
+         {
+          "id": "francis_s2",
+          "name": "Francis Solien",
+          "sub": "l. 1956",
+          "type": "son"
+         },
+         {
+          "id": "albert_d_s",
+          "name": "Albert Donald Solien",
+          "sub": "l. 1953",
+          "type": "son"
+         },
+         {
+          "id": "clarence_s",
+          "name": "Clarence James Solien",
+          "sub": "l. 1960",
+          "type": "son"
+         },
+         {
+          "id": "dennis_s",
+          "name": "Dennis Paddy Solien",
+          "sub": "l. 1962",
+          "type": "son"
+         },
+         {
+          "id": "mary_e_s",
+          "name": "Mary Eileen Solien",
+          "sub": "l. 1964",
+          "type": "daughter"
+         },
+         {
+          "id": "alfred_s",
+          "name": "Alfred Lawrence Solien",
+          "sub": "l. 1965",
+          "type": "son"
+         },
+         {
+          "id": "mark_s",
+          "name": "Mark Roland Solien",
+          "sub": "l. 1967",
+          "type": "son"
+         },
+         {
+          "id": "michaelene_s",
+          "name": "Michaelene Rose Solien",
+          "sub": "l. 1970",
+          "type": "daughter"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "margaret_may",
+      "name": "Margaret Mary Solien",
+      "sub": "l. 1890/1895, w. 1946, m. Arua",
+      "type": "daughter"
+     },
+     {
+      "id": "james_alexis",
+      "name": "James (Jim) Alexis Solien",
+      "sub": "l. 1892, w. 1953",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "mary_t_ja",
+        "name": "Mary Theresa Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "marcella_ja",
+        "name": "Marcella Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "agnes_ja",
+        "name": "Agnes Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "rita_ja",
+        "name": "Rita Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "nellie",
+        "name": "Nellie Solien",
+        "sub": "l. 1925, m. Peter Sariman",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "jim_alex_s",
+          "name": "James (Jim) Alex Sariman",
+          "sub": "l. 1947",
+          "type": "son"
+         },
+         {
+          "id": "rosemary_s",
+          "name": "Rosemary Elizabeth Sariman",
+          "sub": "l. 1950",
+          "type": "daughter"
+         },
+         {
+          "id": "anthony_a_s",
+          "name": "Anthony Archie Sariman",
+          "sub": "l. 1953",
+          "type": "son"
+         },
+         {
+          "id": "peter_l_s",
+          "name": "Peter Laurence Sariman",
+          "sub": "l. 1954",
+          "type": "son"
+         },
+         {
+          "id": "clarence_sar",
+          "name": "Clarence Sariman",
+          "sub": "l. 1956",
+          "type": "son"
+         },
+         {
+          "id": "josephine_sar",
+          "name": "Josephine Sariman",
+          "sub": "l. 1959",
+          "type": "daughter"
+         },
+         {
+          "id": "gloria_m_sar",
+          "name": "Gloria Maureen Sariman",
+          "sub": "l. 1960",
+          "type": "daughter"
+         },
+         {
+          "id": "allan_c_sar",
+          "name": "Allan Christifore Sariman",
+          "sub": "l. 1964",
+          "type": "son"
+         }
+        ]
+       },
+       {
+        "id": "louisa_ja",
+        "name": "Louisa Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "perpetual_ja",
+        "name": "Perpetual Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "maureen_ja",
+        "name": "Maureen Solien",
+        "sub": "",
+        "type": "daughter"
+       },
+       {
+        "id": "marymeme_ja",
+        "name": "Mary Meme Solien",
+        "sub": "",
+        "type": "daughter"
+       }
+      ]
+     },
+     {
+      "id": "marina",
+      "name": "Marina Elizabeth Mary Solien",
+      "sub": "l. 1894/1896, w. 1968",
+      "type": "daughter"
+     },
+     {
+      "id": "charlie",
+      "name": "Charlie Solien",
+      "sub": "l. 1897, m. H.S. Sariman",
+      "type": "son"
+     },
+     {
+      "id": "vivian",
+      "name": "Vivian Joseph Solien",
+      "sub": "l. 1899/1900, w. 1969",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "philomena_v",
+        "name": "Philomena Solien",
+        "sub": "l. 1921, m. Kadio Sariman",
+        "type": "daughter"
+       }
+      ]
+     },
+     {
+      "id": "theresa",
+      "name": "Theresa Solien",
+      "sub": "l. 1898, m. G.M. Sariman",
+      "type": "daughter",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "sam_henry",
+        "name": "Sam Henry Sariman",
+        "sub": "l. 1927, 10 anak",
+        "type": "son"
+       },
+       {
+        "id": "joseph_allan",
+        "name": "Joseph Allan Sariman",
+        "sub": "l. 1929, 6 anak",
+        "type": "son"
+       },
+       {
+        "id": "peter_george",
+        "name": "Peter George Sariman",
+        "sub": "l. 1933, 7 anak",
+        "type": "son"
+       },
+       {
+        "id": "maisie",
+        "name": "Maisie Imelda Sariman",
+        "sub": "l. 1935, m. (1) C.R. Whitfield, (2) L. Price",
+        "type": "daughter",
+        "collapsed": true,
+        "children": [
+         {
+          "id": "george_r_w",
+          "name": "George Richard Whitfield",
+          "sub": "l. 1952",
+          "type": "son"
+         },
+         {
+          "id": "reg_w",
+          "name": "Reginald John Whitfield",
+          "sub": "l. 1953",
+          "type": "son"
+         },
+         {
+          "id": "neville_w",
+          "name": "Neville Ernest Whitfield",
+          "sub": "l. 1955",
+          "type": "son"
+         },
+         {
+          "id": "phillip_w",
+          "name": "Phillip Graham Whitfield",
+          "sub": "l. 1957",
+          "type": "son"
+         },
+         {
+          "id": "angeline_w",
+          "name": "Angeline Rose Ann Whitfield",
+          "sub": "l. 1959",
+          "type": "daughter"
+         },
+         {
+          "id": "charles_r_w",
+          "name": "Charles Rodney Whitfield",
+          "sub": "l. 1962, Koki",
+          "type": "son"
+         },
+         {
+          "id": "sharon_w",
+          "name": "Sharon Whitfield",
+          "sub": "l. 1964",
+          "type": "daughter"
+         },
+         {
+          "id": "leslie_p",
+          "name": "Leslie Price Jr",
+          "sub": "l. ?, dengan Leslie Price",
+          "type": "son"
+         }
+        ]
+       },
+       {
+        "id": "jack_sar",
+        "name": "Jack Sariman",
+        "sub": "l. 1939, 5 anak",
+        "type": "son"
+       },
+       {
+        "id": "rose_louisa",
+        "name": "Rose Louisa Sariman",
+        "sub": "l. 1941, cabang Fabila",
+        "type": "daughter"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "daihanai",
+    "name": "Daihanai Veidiho",
+    "sub": "Istri 2 — Motu, Pulau Tatana",
+    "type": "wife",
+    "children": [
+     {
+      "id": "edress",
+      "name": "Edress (Edward) Solien",
+      "sub": "l. 1888",
+      "type": "son"
+     },
+     {
+      "id": "josephine",
+      "name": "Josephine Solien",
+      "sub": "l. 1892, m. Iorive/Yorive",
+      "type": "daughter"
+     },
+     {
+      "id": "keven_sogo",
+      "name": "Keven Sogo Solien",
+      "sub": "l. 1892, w. 1958",
+      "type": "son"
+     },
+     {
+      "id": "samuel_a",
+      "name": "Samuel Alphonse Solien",
+      "sub": "l. 1891, m. T.S. Sariman",
+      "type": "son",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "keven_sa",
+        "name": "Keven Solien",
+        "sub": "l. 1911, w. 1980, 8 anak",
+        "type": "son"
+       },
+       {
+        "id": "charles_sa",
+        "name": "Charles Solien",
+        "sub": "l. 1913, w. 1957, 5 anak",
+        "type": "son"
+       },
+       {
+        "id": "lucy_mary",
+        "name": "Lucy Mary Solien",
+        "sub": "l. 1915, cabang Gallaher",
+        "type": "daughter"
+       },
+       {
+        "id": "vincent_p",
+        "name": "Vincent Patrick Solien",
+        "sub": "l. 1918, w. 1997, 12 anak",
+        "type": "son"
+       },
+       {
+        "id": "sebastian_o",
+        "name": "Sebastian Okitau Solien",
+        "sub": "l. 1921, w. 1994, 11 anak",
+        "type": "son"
+       },
+       {
+        "id": "john_f",
+        "name": "John Francis Solien",
+        "sub": "l. 1924, w. 1984, 9 anak",
+        "type": "son"
+       },
+       {
+        "id": "baia_s",
+        "name": "Baia Samuel Gabriel Solien",
+        "sub": "l. 1933, 9 anak",
+        "type": "son"
+       }
+      ]
+     },
+     {
+      "id": "philomena_m",
+      "name": "Philomena Mary Solien",
+      "sub": "l. 1899, m. Kassman",
+      "type": "daughter"
+     },
+     {
+      "id": "agnes_d",
+      "name": "Agnes Daihanai Solien",
+      "sub": "l. 1900, w. 1973, m. English",
+      "type": "daughter"
+     },
+     {
+      "id": "lucy_c",
+      "name": "Lucy Cecelia Solien",
+      "sub": "l. 1906, m. J.V. Sariman",
+      "type": "daughter",
+      "collapsed": true,
+      "children": [
+       {
+        "id": "alphonse_sar",
+        "name": "Alphonse Sariman",
+        "sub": "l. 1922",
+        "type": "son"
+       },
+       {
+        "id": "eugene_sar",
+        "name": "Eugene Sariman",
+        "sub": "l. 1923",
+        "type": "son"
+       },
+       {
+        "id": "martha_sar",
+        "name": "Martha Sariman",
+        "sub": "l. 1924",
+        "type": "daughter"
+       },
+       {
+        "id": "edward_sar",
+        "name": "Edward Sariman",
+        "sub": "l. 1926, 10 anak",
+        "type": "son"
+       },
+       {
+        "id": "joseph_sar",
+        "name": "Joseph Sariman",
+        "sub": "l. 1928",
+        "type": "son"
+       },
+       {
+        "id": "gerard_sar",
+        "name": "Gerard Sariman",
+        "sub": "l. 1934, 5 anak",
+        "type": "son"
+       },
+       {
+        "id": "francis_sar",
+        "name": "Francis Sariman",
+        "sub": "l. 1936",
+        "type": "son"
+       },
+       {
+        "id": "anastasius_sar",
+        "name": "Anastasius A. Sariman",
+        "sub": "l. 1938, 8 anak",
+        "type": "son"
+       }
+      ]
+     },
+     {
+      "id": "vincent_sol",
+      "name": "Vincent Solien",
+      "sub": "l. 1906 (wafat semasa bayi)",
+      "type": "son"
+     },
+     {
+      "id": "madeline_sol",
+      "name": "Madeline Solien",
+      "sub": "l. 1908",
+      "type": "daughter"
+     },
+     {
+      "id": "nicholas_sol",
+      "name": "Nicholas Solien",
+      "sub": "l. 1910 (wafat semasa bayi)",
+      "type": "son"
+     }
+    ]
+   }
+  ]
+ },
+ "marriageLinks": [
+  {
+   "from": "theresa",
+   "to": "samuel_a",
+   "label": "George Michael Sariman menikahi Theresa; kerabat Sariman Kadio"
+  },
+  {
+   "from": "keven_sogo",
+   "to": "charlie",
+   "label": "Helen Savisa Sariman menikahi keduanya"
+  },
+  {
+   "from": "george_kevin",
+   "to": "samuel_a",
+   "label": "Theresa Sukira Sariman menikahi keduanya"
+  },
+  {
+   "from": "nellie",
+   "to": "samuel_a",
+   "label": "Nellie menikah dengan Peter Sariman (keluarga Sariman)"
+  },
+  {
+   "from": "lucy_c",
+   "to": "theresa",
+   "label": "Keduanya menikah dengan keturunan Sariman Kadio"
+  },
+  {
+   "from": "philomena_v",
+   "to": "theresa",
+   "label": "Philomena menikah dengan Kadio Sariman"
+  }
+ ],
+ "ui": {
+  "clickToExpand": "Klik untuk membuka",
+  "clickToCollapse": "Klik untuk menutup",
+  "home": "Beranda"
+ }
+}

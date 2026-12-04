@@ -1,0 +1,101 @@
+/* Additions for the multilingual + contributions release (2026-12).
+   Built on the heritage tokens in heritage.css: flat fills, pill buttons
+   (the site's existing control shape), sentence case, no new shadows. */
+
+/* ---------- Language bar (top of every page, scrolls away) ---------- */
+.lang-bar{background:var(--umber);color:var(--paper);display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1rem;padding:.5rem max(1.4rem,calc((100% - 1140px)/2 + 1.4rem));font-family:var(--font-body);font-size:.95rem}
+.lang-bar-label{color:var(--brass-soft)}
+.lang-bar ul{display:flex;flex-wrap:wrap;align-items:center;list-style:none;gap:.15rem .35rem;margin:0;padding:0}
+.lang-bar li{margin:0;padding:0}
+.lang-bar a{display:inline-block;padding:.3rem .55rem;color:var(--paper);text-decoration:none;border-radius:999px;transition:background .2s var(--ease),color .2s var(--ease)}
+.lang-bar a:hover{background:var(--umber-2);color:var(--brass-soft)}
+.lang-bar a[aria-current="page"]{background:var(--brass-soft);color:var(--umber);font-weight:600}
+.lang-bar a:focus-visible{outline:2px solid var(--brass-soft);outline-offset:2px}
+
+@media (max-width:480px){.lang-bar{gap:.15rem .5rem;padding-top:.4rem;padding-bottom:.4rem;font-size:.92rem}.lang-bar a{padding:.28rem .5rem}}
+
+/* ---------- Machine-translation notice ---------- */
+.draft-banner{background:var(--paper-deep);color:var(--ink);padding:.85rem max(1.4rem,calc((100% - 1140px)/2 + 1.4rem));font-size:1rem;line-height:1.5}
+.draft-banner p{max-width:72ch}
+.draft-banner a{font-weight:600;white-space:nowrap}
+
+/* ---------- Per-section suggestion link ---------- */
+.suggest-link{margin-top:2.2rem;text-align:right;font-size:.95rem;max-width:none!important}
+.cta .suggest-link a{color:var(--brass-soft)}
+.untranslated-note{margin-top:1.6rem;font-style:italic;color:var(--ink-soft)}
+.cta .untranslated-note{color:rgba(247,239,223,.8)}
+
+/* ---------- Pill buttons ---------- */
+.btn-pill{display:inline-block;padding:.85rem 1.7rem;border-radius:999px;font-family:var(--font-body);font-size:1.05rem;font-weight:600;line-height:1.2;text-decoration:none;cursor:pointer;border:0;transition:background .2s var(--ease),color .2s var(--ease),transform .15s var(--ease)}
+.btn-pill:active{transform:translateY(1px)}
+.btn-pill:focus-visible{outline:2px solid var(--brass);outline-offset:3px}
+.btn-brass{background:var(--brass-soft);color:var(--umber)!important}
+.btn-brass:hover{background:var(--paper);color:var(--umber)}
+.btn-ink{background:var(--umber);color:var(--paper)!important}
+.btn-ink:hover{background:var(--umber-2);color:var(--brass-soft)!important}
+.btn-ink[disabled]{opacity:.6;cursor:progress}
+.btn-quiet{background:var(--paper-deep);color:var(--ink)!important}
+.btn-quiet:hover{background:var(--paper-edge)}
+
+/* ---------- Share call-to-action inside "How you can help" ---------- */
+.share-cta{margin:1.8rem auto .6rem;text-align:center}
+.cta .share-note{font-size:.95rem;color:rgba(247,239,223,.8);margin-bottom:1.6rem}
+.nav-links a.nav-share{color:var(--bark)}
+
+/* ---------- Contribution form page ---------- */
+.visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.form-masthead{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;flex-wrap:wrap;padding:1rem max(1.4rem,calc((100% - 1140px)/2 + 1.4rem));background:var(--paper-raised)}
+.form-brand{font-family:var(--font-display);font-weight:600;font-size:1.35rem;color:var(--ink);text-decoration:none}
+.form-back{font-size:1rem}
+.form-page{max-width:760px;padding-top:clamp(2rem,6vw,4.5rem);padding-bottom:6rem}
+.form-page h1{font-family:var(--font-display);font-weight:600;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1.02;letter-spacing:-.015em;color:var(--ink);margin-bottom:1rem;text-wrap:balance}
+.form-intro{font-size:1.15rem;line-height:1.55;color:var(--ink);max-width:60ch;margin-bottom:2.6rem}
+
+.contribute-form{display:flex;flex-direction:column;gap:1.6rem;font-size:1.05rem}
+.contribute-form fieldset{border:0;padding:0;margin:0;min-width:0}
+.contribute-form legend{font-family:var(--font-display);font-weight:600;font-size:1.45rem;color:var(--ink);margin-bottom:.8rem;padding:0}
+.form-group{background:var(--paper-raised);padding:1.4rem 1.3rem 1.2rem!important;border-radius:8px;display:flex;flex-direction:column;gap:1.2rem}
+.form-group>legend{float:left;width:100%;margin-bottom:.2rem}
+
+/* type picker: big tappable pills */
+.type-picker{display:flex;flex-wrap:wrap;gap:.55rem}
+.type-picker legend{width:100%}
+.type-picker label{position:relative;display:inline-flex;align-items:center;min-height:48px;padding:.6rem 1.15rem;border-radius:999px;background:var(--paper-deep);color:var(--ink);cursor:pointer;transition:background .2s var(--ease),color .2s var(--ease)}
+.type-picker label:hover{background:var(--paper-edge)}
+.type-picker label.is-on{background:var(--umber);color:var(--paper)}
+.type-picker input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.type-picker label:has(input:focus-visible){outline:2px solid var(--brass);outline-offset:2px}
+
+.field{display:flex;flex-direction:column;gap:.4rem}
+.field label,.field .label,.choice-row legend,.choice-col legend{font-weight:600;color:var(--ink);font-family:var(--font-body);font-size:1.05rem}
+.choice-row legend,.choice-col legend{margin-bottom:.4rem}
+.req{font-weight:400;color:var(--ink-soft)}
+.field input,.field select,.field textarea{font:inherit;font-size:1.05rem;color:var(--ink);background:var(--paper);border:1px solid var(--paper-edge);border-radius:6px;padding:.75rem .85rem;min-height:48px;width:100%}
+.field textarea{resize:vertical;line-height:1.5}
+.field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--brass);outline-offset:1px;border-color:var(--brass)}
+.field [aria-invalid="true"]{border-color:var(--oxblood);outline:2px solid var(--oxblood);outline-offset:1px}
+.field-hint{font-size:.98rem;color:var(--ink-soft);line-height:1.45;max-width:60ch}
+.field-pair{display:grid;grid-template-columns:1fr;gap:1.2rem}
+@media (min-width:620px){.field-pair{grid-template-columns:1fr 1fr}}
+.choice-row{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+.choice-row legend{width:100%}
+.choice-col{display:flex;flex-direction:column;gap:.45rem}
+.choice-row label,.choice-col label{display:inline-flex;align-items:center;gap:.5rem;font-weight:400;min-height:40px;cursor:pointer}
+.choice-row input,.choice-col input,.check input{width:22px;height:22px;accent-color:var(--umber);flex:none}
+.check{display:flex;gap:.75rem;align-items:flex-start;line-height:1.5;cursor:pointer;max-width:62ch}
+.check input{margin-top:.15rem}
+
+.photo-list{list-style:none;margin:.4rem 0 .6rem;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:.8rem;max-width:none}
+.photo-list li{display:flex;flex-direction:column;gap:.45rem;align-items:flex-start}
+.photo-list img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:4px;background:var(--paper-deep)}
+.photo-list .btn-pill{padding:.45rem 1rem;font-size:.95rem}
+.photo-pick{align-self:flex-start;position:relative}
+.photo-pick:has(input:focus-visible){outline:2px solid var(--brass);outline-offset:3px}
+
+.captcha{min-height:65px}
+.form-error{background:var(--oxblood);color:var(--paper);padding:.9rem 1.1rem;border-radius:6px;font-weight:600;max-width:none}
+.form-error:focus{outline:2px solid var(--umber);outline-offset:2px}
+.form-actions{margin-top:.4rem}
+.form-actions .btn-pill{min-height:52px;font-size:1.1rem;padding:.9rem 2rem}
+.form-done{background:var(--paper-raised);padding:2rem 1.6rem;border-radius:8px;font-size:1.2rem;line-height:1.55}
+.form-done-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}

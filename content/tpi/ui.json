@@ -1,0 +1,92 @@
+{
+  "meta": {
+    "title": "Klen Solien Besena: Wokabaut long Histori bilong Famili",
+    "description": "Olgeta histori bilong famili bilong James Peter Subtino Solien (Jimmy Malay) na klen Solien Besena, long Southeast Asia i go long Papua New Guinea na Australia.",
+    "ogTitle": "Famili Solien — Ol Lain Pikinini bilong Jimmy Malay",
+    "ogDescription": "Histori bilong famili Solien Besena — long taim Jimmy Malay i kamap long Papua New Guinea long ol yia 1880 i kam inap long nau, taim ol lain pikinini i stap long planti kantri. Lukim famili tri, DNA, taimlain, na ol stori."
+  },
+  "language": {
+    "label": "Langwis",
+    "draftBanner": "Kompyuta i tanim tok bilong dispela pes, olsem na ating i gat sampela rong. Sapos yu save gut long dispela tok, plis helpim mipela long stretim.",
+    "draftBannerLink": "Givim tok i stret moa",
+    "notTranslatedYet": "Mipela i no tanim tok bilong dispela hap yet, olsem na em i stap long tok Inglis."
+  },
+  "suggest": {
+    "wording": "Givim tok i stret moa long dispela hap"
+  },
+  "cta": {
+    "heading": "Putim moa long stori bilong famili",
+    "text": "Yu gat olpela poto, stori ol tumbuna i bin autim long yu, o wanpela man o meri i no stap long famili tri? Salim long mipela. Wanpela admin bilong famili bai sekim olgeta samting yu salim pastaim, bihain tasol em i kamap long dispela websait.",
+    "button": "Salim poto, stori o famili memba"
+  },
+  "contribute": {
+    "pageTitle": "Salim long Solien Besena",
+    "intro": "Salim poto, stori, samting long stretim, o askim long putim wanpela man o meri long famili tri. Wanpela admin bilong famili bai sekim olgeta samting pastaim, bihain tasol em i kamap long websait. I no gat wanpela samting yu salim bai kamap long websait long em yet.",
+    "backToSite": "Go bek long histori bilong famili",
+    "typeLegend": "Yu laik salim wanem samting?",
+    "types": {
+      "photo": "Poto",
+      "story": "Stori o samting yu tingim",
+      "tree": "Putim o stretim wanpela man o meri long famili tri",
+      "correction": "Stretim wanpela samting long histori",
+      "translation": "Tanim tok i stret moa"
+    },
+    "yourDetails": "Long yu",
+    "name": "Nem bilong yu",
+    "relationship": "Yu gat wanem lain wantaim famili? (sapos yu laik)",
+    "relationshipHint": "Olsem: pikinini bilong tumbuna pikinini bilong Samuel Alphonse Solien",
+    "email": "Imel (sapos yu laik)",
+    "phone": "Namba bilong fon o WhatsApp (sapos yu laik)",
+    "contactHint": "Plis givim wanpela rot mipela inap toktok wantaim yu, sapos mipela i gat askim.",
+    "title": "Sotpela nem bilong en",
+    "titleHint": "Olsem: Marit bilong Charlie Solien, 1964",
+    "story": "Stori bilong yu o toktok long en",
+    "storyHint": "Husat i stap long en, long wanem ples na wanem taim, na olgeta samting yu save long en.",
+    "photos": "Ol poto (sapos yu laik, inap 5)",
+    "photosHint": "Fon bilong yu bai mekim ol poto i liklik pastaim long salim, bilong sevim data. Mipela i rausim save long ples we yu kisim poto.",
+    "section": "Wanem hap bilong pes?",
+    "suggestedText": "Tok yu laik putim",
+    "person": {
+      "heading": "Man o meri",
+      "fullName": "Olgeta nem",
+      "living": "Em i stap laip yet?",
+      "livingYes": "Yes, em i stap laip",
+      "livingNo": "Nogat, em i dai pinis",
+      "livingUnsure": "Mi no save",
+      "consent": "Dispela man o meri i orait long mi putim em (o mi papa, mama o man i lukautim em).",
+      "livingNote": "Long man o meri i stap laip yet, websait i soim tasol ol samting em i orait long en (long daunbilo), na i no soim wanpela samting sapos em i no orait.",
+      "born": "Yia o de em i bon (sapos yu laik)",
+      "died": "Yia o de em i dai (sapos yu laik)",
+      "parents": "Papa na mama (nem)",
+      "spouse": "Man o meri bilong em (sapos yu laik)",
+      "notes": "Narapela samting moa (sapos yu laik)",
+      "show": "Websait i ken soim wanem samting long dispela man o meri i stap laip yet?",
+      "showName": "Nem tasol",
+      "showYear": "Nem na yia em i bon",
+      "showFull": "Nem, de em i bon na ples em i bon long en"
+    },
+    "rights": "Mi yet mi kisim ol dispela poto, o mi gat orait long salim, na mi amamas long ol admin bilong famili i putim samting mi salim long dispela websait.",
+    "submit": "Salim long ol admin bilong famili",
+    "sending": "Mi salim nau…",
+    "thanks": "Tenkyu. Samting yu salim i go pinis long ol admin bilong famili. Ol bai sekim, na ating ol bai toktok wantaim yu sapos ol i gat askim.",
+    "sendAnother": "Salim narapela samting",
+    "errors": {
+      "required": "Plis raitim samting long hia.",
+      "contact": "Plis givim imel o namba bilong fon.",
+      "rights": "Plis makim boks long soim olsem yu orait.",
+      "consent": "Long man o meri i stap laip yet, mipela i mas kisim orait bilong em pastaim.",
+      "tooManyPhotos": "Plis makim inap 5 poto tasol.",
+      "notImage": "Yu ken salim poto tasol (JPG, PNG, HEIC o WebP).",
+      "tooBig": "Dispela poto i bikpela tumas, maski fon i mekim i liklik pinis.",
+      "captcha": "Mipela i no inap save olsem wanpela man o meri tru i salim dispela. Plis lodim gen dispela pes na traim gen.",
+      "generic": "Samting i bagarap na samting yu salim i no go. Plis traim gen liklik taim bihain.",
+      "rateLimited": "Planti tumas i salim long dispela konekson. Plis traim gen bihain.",
+      "invalid": "Dispela i no luk stret. Plis sekim gen."
+    },
+    "sectionAny": "Olgeta pes",
+    "removePhoto": "Rausim",
+    "photoAlt": "Poto yu makim",
+    "required": "mas raitim",
+    "privacy": "Ol admin bilong famili tasol inap lukim ol namba na imel bilong yu, na ol i yusim long askim yu long samting yu salim tasol. Sapos yu laik ol i rausim samting yu salim, salim tok long dispela fom na ol admin bai rausim."
+  }
+}
