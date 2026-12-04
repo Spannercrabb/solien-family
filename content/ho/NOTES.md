@@ -162,3 +162,63 @@ Word order and the use of `ese`, `be`, `ia/idia` should get the closest check.
 
 ## Added later by Saul (not by the translator)
 - `ui.json` contribute.privacy: written by Saul after the main pass, NOT checked by anyone. English: "Only the family admins can see your contact details, and they use them only to ask you about what you sent. If you want something you sent deleted, send a message through this form and the admins will remove it."
+- `ui.json` contribute.errors.captcha (reworded for the invisible bot check) and errors.invalid (new): written by Saul, unchecked.
+
+
+## Gemini 3.1 Pro second opinion (5 Dec 2026, model knowledge only, NOT a speaker)
+None of these were applied: two machines disagreeing is not proof. For the fluent reviewer.
+
+Here is the review of the flagged phrases and the overall translation quality. The translator has done an impressive job adhering to Hiri Motu (Police Motu) syntax, avoiding True Motu complexities, and finding pragmatic ways to express modern or unfamiliar concepts. 
+
+| # | file | flagged phrase | verdict | better rendering | reason/confidence |
+|---|---|---|---|---|---|
+| 1 | `chrome.html` | "Tubuna Ginigunana" | yes | | "Tubuna" (ancestor) + "Ginigunana" (first) is exactly how "Patriarch" or "First Ancestor" is expressed. High confidence. |
+| 2 | `chrome.html` | "Ginigunana" (Home) | awkward | `Rau Badana` | "Ginigunana" means "the first one". For website navigation, "Rau Badana" (Main Page) or "Rau Ginigunana" (First Page) is standard. |
+| 3 | `chrome.html` | "Bese ena Sivarai Gunana" | yes | | Natural translation for "Family Heritage/Old Story". |
+| 4 | `chrome.html` | "Menu kehoa eiava koua" / "Atai dekenai lou" | yes | | Very clear, functional Police Motu UI instructions. |
+| 5 | `dedication.html` | "tau ta, tau badana herea" | yes | | Apposition works well here for emphasis ("one man, a truly great man"). |
+| 6 | `dedication.html` | "ena ladana be do iduhu ta, do bese ta, bona do kara ta, ia mauri noho" | awkward | `Ena ladana be iduhu ta, bese ta, bona mauri karana ta bamona ia noho.` | HM does not use the future marker `do` to mean "still". Using `bamona` (like) and `noho` (continues/stays) captures the enduring nature naturally. |
+| 7 | `footer.html` | "Ginigabena idia hamatamataia" | yes | | "They made it new last/recently" is a great, natural phrasing. |
+| 8 | `01-patriarch.html` | "misinari taudia ese ena tauanina idia operate" | yes | | Using the English loan "operate" is correct as there is no HM medical equivalent. |
+| 9 | `01-patriarch.html` | "ena Asia toana... ena rara lalonai ia goada herea" / "rara lalonai ia heau noho" | awkward | (1st part is fine); `bese ena rara lalonai ia noho` | Blood does not "run" (`heau`) in HM idioms. Simply saying it "stays/lives in the blood" (`rara lalonai ia noho`) is fluent. |
+| 10 | `01-patriarch.html` | "aria badadia ia karaia" | yes | | "Aria" is the universally understood word for a feast or party. |
+| 11 | `01-patriarch.html` | "lau laloa goada herea", "sinavai maragi...", "'cratur'", "taravatu ia badinaia goada" | yes | | Excellent idiomatic translations of descriptive English concepts. |
+| 12 | `01-patriarch.html` | "ena ipidi ia explode" | awkward | `ena ipidi ia pou` | `Pou` is the standard, everyday HM word for burst/explode (e.g., used for guns, tires, balloons). |
+| 13 | `01-patriarch.html` | "Hisihisi ia hamasea muramura" | yes | | Literal and perfectly understood: "medicine that kills the pain". |
+| 14 | `01-patriarch.html` | "regena ta ia karaia lasi" | yes | | Correct syntax for "made no sound". |
+| 15 | `01-patriarch.html` | "vanagi ia hakaua" | yes | | `Hakaua` (steer/lead/handle) is the correct verb for a boat. |
+| 16 | `01-patriarch.html` | "Wiki rua lalonai" | yes | | Correct borrowing and postposition. |
+| 17 | `01-patriarch.html` | "Manu Huina Hunia Hoihoi" / "hunia ai ia siaia" | yes | | "Hunia" (hide/secret) combined with trade or sending accurately means smuggling. |
+| 18 | `01-patriarch.html` | "ia itaia, to ia itaia lasi bamona ia karaia" | yes | | "Saw it, but acted like he didn't see it." A perfectly structured HM idiom. |
+| 19 | `01-patriarch.html` | "Austro-Hungarian Empire ena king ena gabu gabeai do ia abia tauna" | yes | | Descriptive, clear workaround for a complex political title. |
+| 20 | `01-patriarch.html` | "idia giroagiroa noho" | yes | | Reduplication perfectly conveys "led in circles / kept turning them around". |
+| 21 | `01-patriarch.html` | "kwarana turia" | yes | | Correct HM term for skull (literally "head bone"). |
+| 22 | `01-patriarch.html` | "kopina kurokuro lasi tauna" / "Dimdim" | awkward | `kopina kurokuro lasi tauna` (keep); `kurokuro tauna` (replace Dimdim) | "Dimdim" is primarily Milne Bay/Suau dialect. In Port Moresby HM, white men are universally `kurokuro taudia` or `Taubada`. |
+| 23 | `01-patriarch.html` | "idia hepapahuahu" / "kara maragimaragi" / "ia haheauka diba lasi" | yes | | `Haheauka` is the exact word for endure/bear. All three are excellent HM. |
+| 24 | `01-patriarch.html` | "ena hetura ia hagoadaia" / "taunimanima rua edia huanai ia hereva tauna" | yes | | Clear, analytic translations mapping perfectly to HM grammar. |
+| 25 | `01-patriarch.html` | "unai orea ia lulua" / "&ldquo;maino&rdquo; hanua" | yes | | `Lulua` (chase) and `maino` (peace) are exactly right. |
+| 26 | `02-origin.html` | "Ia hegeregere / Ia hegeregere lasi" | wrong | `Abia dae / Abia dae lasi` OR `Ura / Ura lasi` | `Hegeregere` means "capable/equal/enough". It does not mean "In favor of". "Abia dae" (accept) is the correct counterpart for For/Against. |
+| 27 | `02-origin.html` | "ia hamanokamanokaia" / "ia hadokoa lasi" | yes | | Correct causatives: make weak (`hamanokaia`), make stop (`hadokoa`). |
+| 28 | `02-origin.html` | "bapatiso" | yes | | Standard missionary loanword used universally. |
+| 29 | `02-origin.html` | "taunimanima idia laloa kerere ia be Muslim" | yes | | "People thought incorrectly he was Muslim"—very natural phrasing. |
+| 30 | `04-find-branch.html` | "X be Y ia headava" / "Y ida idia headava" | awkward | `X be Y ida ia headava` | Needs the preposition `ida` (with). "Idia" (they) implies multiple people married Y; "ia" (he/she) is correct for a single person marrying Y. |
+| 31 | `04-find-branch.html` | "Emu Bese Davaria" | yes | | Clear instruction. |
+| 32 | `05-dna.html` | "test ena haere momokani" / "DNA ese Ia Hamomokania" | yes | | Using `hamomokania` (make true/confirm) is spot on. |
+| 33 | `07-today.html` | "taunimanima ese idia diba bona idia abia dae" | yes | | `Diba` (know) + `abia dae` (accept) perfectly renders "recognised". |
+| 34 | `07-today.html` | "kara sikuli" | awkward | `Tubuna kara sikuli` OR `Kastom sikuli` | "Kara" alone just means "behavior", so "kara sikuli" sounds like a reform school. "Tubuna kara" specifically means traditional culture. |
+| 35 | `07-today.html` | "ia boio garina" | yes | | `Garina` (fear of/lest) is the correct grammatical way to say "in danger of". |
+| 36 | `07-today.html` | "oi lalohisihisi", "oi sibona bamona oi laloa", "music gauna ta oi gaukaralaia ena dala oi diba" | awkward | `oi lalohisihisi bona oi laloa oi sibona oi noho, miusik gauna ta gadara dalana do oi dibaia...` | `Gaukaralaia` means to work at something. One "plays" (`gadara`) a musical instrument. |
+| 37 | `07-today.html` | "dala ia kehoa hahine" / "PNG totona ia gini" | yes | | "Woman who opened the path" is a beautiful, idiomatic way to say pioneer. |
+| 38 | `08-heritage.html` | "ena ruma be au lata ai idia gini" / "gabu iharuana" | yes | | "Stands on tall poles" perfectly describes a stilt house. |
+| 39 | `11-mysteries.html` | "Badana herea / Bada / Bada lasi, maragi lasi / Maragi / Maragi herea" | yes | | This scale is logical and immediately understandable to a HM speaker. |
+| 40 | `12-help.html` | "Inai sivarai be ia mauri noho revareva" / "oi vareai" | awkward | `Inai sivarai be revareva maurina ta` | Adjectives follow nouns in HM. A verb phrase shouldn't pre-modify a noun like English. |
+| 41 | `03-family-tree.html` | "heatu ta", "ia tai lasi", "Tubuna+" | yes | | "Tubuna" being reciprocal (grandchild/grandparent) is fine here due to the suffix/context. |
+| 42 | `03-family-tree.html` | "Hereva ai" / "Laulau ai (Interactive)" | yes | | "In words" / "In picture" is a clever UI adaptation. |
+| 43 | `ui.json` | "Computer ese ... ia giroa" | awkward | `Computer ese gado ia hanaia` | `Giroa` means physically turn. To translate languages is `gado hanaia` or `hahanaia`. |
+| 44 | `ui.json` | "Sivarai ta, eiava oi laloa lou gauna ta" | yes | | "A story, or a thing you think back on"—highly idiomatic. |
+| 45 | `ui.json` | "ia hamaragia" / "Gabu ena sivarai be idia kokia" | yes | | Causative `hamaragia` (make smaller) and `kokia` (take out/remove) are correct. |
+| 46 | `ui.json` | "ita ura" (required) | awkward | `Do oi torea` OR `Gau badana` | "Ita ura" means "we want", which is weak for a required form field. "Do oi torea" (You must write it) is clearer. |
+| 47 | `ui.json` | "Click: ma haida oi itaia" / "Click: oi hunia" | yes | | Functional, simple commands perfectly suited for UI. |
+
+### Overall Quality
+The translation demonstrates an excellent, highly pragmatic grasp of modern Hiri Motu (Police Motu), successfully avoiding the complex affixes of True Motu while remaining fluent and respectful to Port Moresby speakers. Vocabulary choices are overwhelmingly natural, utilizing descriptive phrasing or accepted loanwords perfectly where technical English terms lack direct equivalents. While a few English grammatical calques occasionally slipped in (such as placing verb modifiers before nouns or literalizing English idioms like "running blood"), adjusting these minor points results in an outstanding, highly readable text.

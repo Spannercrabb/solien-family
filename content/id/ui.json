@@ -78,9 +78,10 @@
       "tooManyPhotos": "Mohon pilih maksimal 5 foto.",
       "notImage": "Hanya foto yang dapat dikirim (JPG, PNG, HEIC, atau WebP).",
       "tooBig": "Foto ini masih terlalu besar meskipun sudah diperkecil.",
-      "captcha": "Mohon selesaikan pemeriksaan bahwa Anda bukan robot.",
+      "captcha": "Pemeriksaan otomatis kami tidak dapat memastikan bahwa ini dikirim oleh manusia. Muat ulang halaman lalu coba lagi.",
       "generic": "Terjadi kesalahan dan kiriman Anda tidak terkirim. Mohon coba lagi sebentar lagi.",
-      "rateLimited": "Terlalu banyak kiriman dari koneksi ini. Mohon coba lagi nanti."
+      "rateLimited": "Terlalu banyak kiriman dari koneksi ini. Mohon coba lagi nanti.",
+      "invalid": "Sepertinya ini tidak benar. Mohon periksa kembali."
     },
     "sectionAny": "Seluruh halaman",
     "removePhoto": "Hapus",

@@ -182,8 +182,8 @@ export function ContributeForm({
       (type === "photo" && photos.length === 0 && fail("required", "photos")) ||
       (!v("name") && fail("required", "name")) ||
       (!v("email") && !v("phone") && fail("contact", "email")) ||
-      (!!v("email") && !EMAIL_RE.test(v("email")) && fail("required", "email")) ||
-      (!!v("phone") && !PHONE_RE.test(v("phone")) && fail("required", "phone")) ||
+      (!!v("email") && !EMAIL_RE.test(v("email")) && fail("invalid", "email")) ||
+      (!!v("phone") && !PHONE_RE.test(v("phone")) && fail("invalid", "phone")) ||
       (data.get("rights") !== "yes" && fail("rights", "rights"));
     if (invalidNow) return;
     if (turnstileSiteKey && !String(data.get("cf-turnstile-response") || "")) {

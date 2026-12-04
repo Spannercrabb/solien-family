@@ -7,7 +7,9 @@ const TEST_SECRET = "1x0000000000000000000000000000000AA";
 // https://developers.cloudflare.com/turnstile/get-started/server-side-validation/
 export async function verifyTurnstile(token: string, ip: string | null, action = "contribute"): Promise<boolean> {
   if (!token || token.length > 2048) return false;
-  const body = new URLSearchParams({ secret: env.turnstileSecret, response: token });
+  const secret = env.turnstileSecret;
+  if (!secret) return false;
+  const body = new URLSearchParams({ secret, response: token });
   if (ip) body.set("remoteip", ip);
   try {
     const res = await fetch("https://challenges.cloudflare.com/turnstile/v0/siteverify", {
@@ -21,7 +23,7 @@ export async function verifyTurnstile(token: string, ip: string | null, action =
     // One site key serves the form and the admin sign-in: the token must carry the
     // action it was issued for. (Cloudflare's always-pass test secret, used only in
     // development and previews, returns a fixed action, so it is exempt.)
-    if (env.turnstileSecret === TEST_SECRET) return true;
+    if (secret === TEST_SECRET) return true;
     return data.action === action;
   } catch {
     return false;

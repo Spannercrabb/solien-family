@@ -1,6 +1,6 @@
 import { createHash, randomUUID } from "node:crypto";
 import { adminDb, BUCKET, env } from "@/lib/server-env";
-import { verifyTurnstile } from "@/lib/turnstile";
+import { passesBotCheck } from "@/lib/bot-check";
 import { sanitizeJpeg } from "@/lib/jpeg";
 import { isLocale } from "@/lib/locales";
 import {
@@ -44,7 +44,7 @@ export async function POST(req: Request) {
     const form = await req.formData();
     const ip = clientIp(req);
 
-    if (!(await verifyTurnstile(text(form, "cf-turnstile-response", 2048), ip))) {
+    if (!(await passesBotCheck(form, ip, "contribute"))) {
       return json({ error: "captcha" }, 400);
     }
 
@@ -163,8 +163,8 @@ function parse(form: FormData): Parsed | (Fail & { field?: string }) {
     if (tooLong(v, max)) return fail(400, "generic");
   }
   if (!email && !phone) return { ...fail(400, "contact"), field: "email" };
-  if (email && !EMAIL_RE.test(email)) return { ...fail(400, "required"), field: "email" };
-  if (phone && !PHONE_RE.test(phone)) return { ...fail(400, "required"), field: "phone" };
+  if (email && !EMAIL_RE.test(email)) return { ...fail(400, "invalid"), field: "email" };
+  if (phone && !PHONE_RE.test(phone)) return { ...fail(400, "invalid"), field: "phone" };
   if (form.get("rights") !== "yes") return { ...fail(400, "rights"), field: "rights" };
 
   if ((type === "story" || type === "correction") && !body) return { ...fail(400, "required"), field: "body" };

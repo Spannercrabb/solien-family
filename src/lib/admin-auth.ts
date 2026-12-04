@@ -1,12 +1,15 @@
 import "server-only";
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
+import { io } from "next/cache";
 import { createServerClient } from "@supabase/ssr";
 import { env } from "./server-env";
 
-// Admin sign-in uses Supabase Auth (email + password; public sign-ups are off in
-// the project). Being signed in is not enough: the email must also be listed in
-// ADMIN_EMAILS. Every admin page and every admin action calls requireAdmin().
+// Admin sign-in: Supabase Auth email + password (public sign-ups are off in the
+// project), then a 6-digit code from an authenticator app (TOTP). Being signed in
+// is not enough on its own: the email must be in ADMIN_EMAILS AND the session must
+// have passed the second step (assurance level aal2). Every admin page and every
+// admin action calls requireAdmin().
 
 export async function authClient() {
   const store = await cookies();
@@ -24,16 +27,32 @@ export async function authClient() {
   });
 }
 
-export async function currentAdmin(): Promise<string | null> {
+export type AdminSession =
+  | { state: "signed-out" }
+  | { state: "needs-code"; email: string } // password OK, second step not done yet
+  | { state: "ok"; email: string };
+
+export async function adminSession(): Promise<AdminSession> {
+  // The session check reads the clock (token expiry): per request, never prerendered.
+  await io();
   const supabase = await authClient();
-  const { data, error } = await supabase.auth.getUser();
-  if (error || !data.user?.email) return null;
+  const { data, error } = await supabase.auth.getUser(); // validated by Supabase, not just the cookie
+  if (error || !data.user?.email) return { state: "signed-out" };
   const email = data.user.email.toLowerCase();
-  return env.adminEmails.includes(email) ? email : null;
+  if (!env.adminEmails.includes(email)) return { state: "signed-out" };
+  const aal = await supabase.auth.mfa.getAuthenticatorAssuranceLevel();
+  if (aal.error || aal.data.currentLevel !== "aal2") return { state: "needs-code", email };
+  return { state: "ok", email };
+}
+
+export async function currentAdmin(): Promise<string | null> {
+  const s = await adminSession();
+  return s.state === "ok" ? s.email : null;
 }
 
 export async function requireAdmin(): Promise<string> {
-  const email = await currentAdmin();
-  if (!email) redirect("/admin/login");
-  return email;
+  const s = await adminSession();
+  if (s.state === "signed-out") redirect("/admin/login");
+  if (s.state === "needs-code") redirect("/admin/mfa");
+  return s.email;
 }

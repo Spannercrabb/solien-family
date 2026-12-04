@@ -103,3 +103,11 @@ textarea,input[type=email],input[type=password]{font:inherit;width:100%;padding:
   .queue-date{grid-column:2;text-align:left;margin-top:-2px}
   .kv{grid-template-columns:96px 1fr}
 }
+
+/* second step (TOTP) */
+.mfa-setup{display:flex;flex-direction:column;gap:10px;margin-bottom:8px}
+.mfa-setup img{background:#fff;padding:10px;border-radius:8px;width:200px;height:200px}
+.mfa-setup summary{cursor:pointer;color:var(--bark);font-size:14px}
+.mfa-secret{display:block;margin-top:6px;font:14px/1.4 ui-monospace,Consolas,monospace;word-break:break-all;background:var(--panel);padding:8px;border-radius:6px}
+.mfa-out{margin-top:20px;font-size:14px}
+input[inputmode=numeric]{font:inherit;width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--ink);font-size:20px;letter-spacing:.2em}

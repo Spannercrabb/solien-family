@@ -90,3 +90,4 @@ Kept untranslated: personal names, nicknames ("Jimmy Malay", "Toaguba", "Handsom
 
 ## Added later by Saul
 - `ui.json` contribute.privacy and person.livingNote were (re)written by Saul after the main pass; worth a speaker's check.
+- `ui.json` contribute.errors.captcha (reworded for the invisible bot check) and errors.invalid (new): written by Saul, unchecked.

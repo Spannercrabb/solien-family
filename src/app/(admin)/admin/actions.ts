@@ -5,7 +5,7 @@ import { revalidatePath } from "next/cache";
 import { adminDb, BUCKET } from "@/lib/server-env";
 import { authClient, requireAdmin } from "@/lib/admin-auth";
 import { headers } from "next/headers";
-import { verifyTurnstile } from "@/lib/turnstile";
+import { passesBotCheck } from "@/lib/bot-check";
 
 const STATUSES = ["pending", "approved", "rejected", "added"] as const;
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
@@ -18,8 +18,8 @@ export async function signIn(_prev: { error?: string } | undefined, form: FormDa
   // sign-in rate limit (every sign-in reaches Supabase from Vercel's addresses).
   const h = await headers();
   const ip = h.get("x-real-ip") || h.get("x-forwarded-for")?.split(",")[0]?.trim() || null;
-  if (!(await verifyTurnstile(String(form.get("cf-turnstile-response") || ""), ip, "admin_login"))) {
-    return { error: "Please complete the check that you're not a robot, then try again." };
+  if (!(await passesBotCheck(form, ip, "admin_login"))) {
+    return { error: "The sign-in looked automated, so it was blocked. Reload the page and try again." };
   }
   const supabase = await authClient();
   const { error } = await supabase.auth.signInWithPassword({ email, password });

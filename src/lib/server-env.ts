@@ -14,7 +14,8 @@ export const env = {
   get supabaseUrl() { return need("SUPABASE_URL"); },
   get supabaseSecretKey() { return need("SUPABASE_SECRET_KEY"); },
   get supabasePublishableKey() { return need("SUPABASE_PUBLISHABLE_KEY"); },
-  get turnstileSecret() { return need("TURNSTILE_SECRET_KEY"); },
+  /** Optional: Turnstile is an extra layer on top of Vercel BotID. */
+  get turnstileSecret() { return process.env.TURNSTILE_SECRET_KEY || ""; },
   get ipHashSalt() { return need("IP_HASH_SALT"); },
   /** Lower-case emails allowed into /admin, comma-separated. */
   get adminEmails() {

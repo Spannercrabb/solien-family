@@ -6,7 +6,7 @@
     "ogDescription": "Histori bilong famili Solien Besena — long taim Jimmy Malay i kamap long Papua New Guinea long ol yia 1880 i kam inap long nau, taim ol lain pikinini i stap long planti kantri. Lukim famili tri, DNA, taimlain, na ol stori."
   },
   "language": {
-    "label": "Tok",
+    "label": "Langwis",
     "draftBanner": "Kompyuta i tanim tok bilong dispela pes, olsem na ating i gat sampela rong. Sapos yu save gut long dispela tok, plis helpim mipela long stretim.",
     "draftBannerLink": "Givim tok i stret moa",
     "notTranslatedYet": "Mipela i no tanim tok bilong dispela hap yet, olsem na em i stap long tok Inglis."
@@ -78,9 +78,10 @@
       "tooManyPhotos": "Plis makim inap 5 poto tasol.",
       "notImage": "Yu ken salim poto tasol (JPG, PNG, HEIC o WebP).",
       "tooBig": "Dispela poto i bikpela tumas, maski fon i mekim i liklik pinis.",
-      "captcha": "Plis mekim sek long soim olsem yu no robot.",
+      "captcha": "Mipela i no inap save olsem wanpela man o meri tru i salim dispela. Plis lodim gen dispela pes na traim gen.",
       "generic": "Samting i bagarap na samting yu salim i no go. Plis traim gen liklik taim bihain.",
-      "rateLimited": "Planti tumas i salim long dispela konekson. Plis traim gen bihain."
+      "rateLimited": "Planti tumas i salim long dispela konekson. Plis traim gen bihain.",
+      "invalid": "Dispela i no luk stret. Plis sekim gen."
     },
     "sectionAny": "Olgeta pes",
     "removePhoto": "Rausim",

@@ -78,9 +78,10 @@
       "tooManyPhotos": "Mani laulau 5 ela bona oi abia.",
       "notImage": "Laulau sibona oi siaia diba (JPG, PNG, HEIC eiava WebP).",
       "tooBig": "Inai laulau be ia bada herea, ia hamaragia murinai danu.",
-      "captcha": "Mani oi hahedinaraia, oi be robot lasi.",
+      "captcha": "Ai ena matamata ese ia itaia diba lasi taunimanima ta ese ia siaia. Mani inai rau oi abia lou, bona oi karaia lou.",
       "generic": "Gau ta ia kerere, bona emu gau be ia lao lasi. Mani gabeai sisina oi karaia lou.",
-      "rateLimited": "Inai connection amo gau momo herea idia siaia. Mani gabeai oi karaia lou."
+      "rateLimited": "Inai connection amo gau momo herea idia siaia. Mani gabeai oi karaia lou.",
+      "invalid": "Inai be ia maoro lasi bamona. Mani oi itaia lou."
     },
     "sectionAny": "Revareva iboudiai",
     "removePhoto": "Kokia",

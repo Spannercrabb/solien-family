@@ -78,9 +78,10 @@
       "tooManyPhotos": "Please choose up to 5 photos.",
       "notImage": "Only photos can be sent (JPG, PNG, HEIC or WebP).",
       "tooBig": "This photo is too large even after shrinking it.",
-      "captcha": "Please complete the check that you are not a robot.",
+      "captcha": "Our automatic check couldn't confirm this was sent by a person. Please reload the page and try again.",
       "generic": "Something went wrong and your contribution was not sent. Please try again in a moment.",
-      "rateLimited": "Too many sends from this connection. Please try again later."
+      "rateLimited": "Too many sends from this connection. Please try again later.",
+      "invalid": "This doesn't look right. Please check it."
     },
     "sectionAny": "The whole page",
     "removePhoto": "Remove",
