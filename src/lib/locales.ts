@@ -15,14 +15,19 @@ type LocaleInfo = {
   nativeName: string;
   /** Machine translation not yet checked by a fluent speaker */
   draft: boolean;
+  /** Shown in the language bar and hreflang tags. Unlisted pages still load by direct link but are noindex. */
+  listed: boolean;
 };
 
 export const LOCALE_INFO: Record<Locale, LocaleInfo> = {
-  en: { htmlLang: "en-AU", ogLocale: "en_AU", nativeName: "English", draft: false },
-  tpi: { htmlLang: "tpi", ogLocale: "tpi_PG", nativeName: "Tok Pisin", draft: true },
-  ho: { htmlLang: "ho", ogLocale: "ho_PG", nativeName: "Hiri Motu", draft: true },
-  id: { htmlLang: "id", ogLocale: "id_ID", nativeName: "Bahasa Indonesia", draft: true },
+  en: { htmlLang: "en-AU", ogLocale: "en_AU", nativeName: "English", draft: false, listed: true },
+  tpi: { htmlLang: "tpi", ogLocale: "tpi_PG", nativeName: "Tok Pisin", draft: true, listed: true },
+  ho: { htmlLang: "ho", ogLocale: "ho_PG", nativeName: "Hiri Motu", draft: true, listed: true },
+  id: { htmlLang: "id", ogLocale: "id_ID", nativeName: "Bahasa Indonesia", draft: true, listed: false },
 };
+
+/** Languages offered in the language bar (hidden ones are left out). */
+export const LISTED_LOCALES: readonly Locale[] = LOCALES.filter((l) => LOCALE_INFO[l].listed);
 
 export function isLocale(value: string): value is Locale {
   return (LOCALES as readonly string[]).includes(value);
