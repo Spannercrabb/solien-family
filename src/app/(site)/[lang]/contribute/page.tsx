@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { LOCALE_INFO, LOCALES, isLocale, localePath } from "@/lib/locales";
+import { LISTED_LOCALES, LOCALE_INFO, isLocale, localePath } from "@/lib/locales";
 import { getPageContent, getUi } from "@/lib/content";
 import { SITE } from "@/lib/render-page";
 import { DraftBanner, LanguageBar } from "@/components/LanguageBar";
@@ -15,8 +15,9 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/contribute
     description: ui.contribute.intro,
     alternates: {
       canonical: `${SITE}${localePath(lang, "/contribute")}`,
-      languages: Object.fromEntries(LOCALES.map((l) => [LOCALE_INFO[l].htmlLang, `${SITE}${localePath(l, "/contribute")}`])),
+      languages: Object.fromEntries(LISTED_LOCALES.map((l) => [LOCALE_INFO[l].htmlLang, `${SITE}${localePath(l, "/contribute")}`])),
     },
+    ...(LOCALE_INFO[lang].listed ? {} : { robots: { index: false } }),
   };
 }
 

@@ -7,7 +7,7 @@ stories, corrections and family-tree additions.
 ## Decisions (Dom, 4 Dec)
 - Translations: machine-drafted, published labelled as drafts, with a
   "suggest a better wording" link on every section. Speakers fix them over time.
-- Languages: English (root), Tok Pisin `/tpi`, Hiri Motu `/ho`, Bahasa Indonesia `/id`.
+- Languages: English (root), Tok Pisin `/tpi`, Hiri Motu `/ho`, Bahasa Indonesia `/id` (hidden from the language bar and noindex since 5 Dec 2026; `listed` flag in `src/lib/locales.ts`).
   Motu (true village Motu) only if a family speaker wants to write it; Dutch/German no.
 - Approvers: Dom + a family admin (emails to come). Nothing publishes itself.
 - Living people: show only what they agree to (name only / + birth year / + date and place).
