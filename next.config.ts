@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
 
 // English is served at the site root (solien.me/, solien.me/contribute);
-// translations live under /tpi, /ho and /id. Internally every page sits under
+// translations live under /tpi, /ho and /id (/id is hidden from the bar, see locales.ts). Internally every page sits under
 // app/(site)/[lang], so the root paths are rewritten to /en and the /en paths
 // are redirected away to keep one public address per page.
 const nextConfig: NextConfig = {

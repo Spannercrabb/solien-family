@@ -1,4 +1,6 @@
-// Languages the site is published in. English is the source; the others are
+// Languages the site is published in (Bahasa Indonesia is built but hidden from
+// the language bar since 5 Dec 2026: flip its "listed" flag to bring it back).
+// English is the source; the others are
 // machine-drafted translations that family members can correct through the
 // "suggest a better wording" links (see /contribute?type=translation).
 
@@ -28,6 +30,11 @@ export const LOCALE_INFO: Record<Locale, LocaleInfo> = {
 
 /** Languages offered in the language bar (hidden ones are left out). */
 export const LISTED_LOCALES: readonly Locale[] = LOCALES.filter((l) => LOCALE_INFO[l].listed);
+
+/** The bar for a page: the listed languages, plus the page's own language if it is a hidden one. */
+export function barLocales(current: Locale): readonly Locale[] {
+  return LOCALES.filter((l) => LOCALE_INFO[l].listed || l === current);
+}
 
 export function isLocale(value: string): value is Locale {
   return (LOCALES as readonly string[]).includes(value);

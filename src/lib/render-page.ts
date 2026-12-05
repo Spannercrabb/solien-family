@@ -1,6 +1,6 @@
 import "server-only";
 import { cacheLife } from "next/cache";
-import { LISTED_LOCALES, LOCALE_INFO, localePath, type Locale } from "./locales";
+import { LISTED_LOCALES, LOCALE_INFO, barLocales, localePath, type Locale } from "./locales";
 import { getPageContent, getUi } from "./content";
 
 // The family-history pages are plain static HTML: no React and no framework
@@ -19,7 +19,7 @@ function abs(path: string) {
 }
 
 export function languageBarHtml(current: Locale, label: string, rest = "") {
-  const items = LISTED_LOCALES.map((l) => {
+  const items = barLocales(current).map((l) => {
     const info = LOCALE_INFO[l];
     const cur = l === current ? ' aria-current="page"' : "";
     return `<li><a href="${localePath(l, rest)}" hreflang="${info.htmlLang}" lang="${info.htmlLang}"${cur}>${escapeHtml(info.nativeName)}</a></li>`;
